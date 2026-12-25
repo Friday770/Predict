@@ -45,13 +45,13 @@ CSV 中 `scope=all40` 是两套 20 次的合并，`cv3`、`cv20` 和 `fresh20` �
 
 ## 复核与复现
 
-在解压后的 comparison_v4 目录中，只需要 Python、NumPy、pandas 即可核对主表。该脚本从逐行预测和 19 个分位点独立计算点指标、覆盖率、宽度、WIS、CRPS、Brier 及各优化器的种子结果，无需 GPU 或训练环境。
+在本目录中，只需要 Python、NumPy、pandas 即可核对主表。该脚本从逐行预测和 19 个分位点独立计算点指标、覆盖率、宽度、WIS、CRPS、Brier 及各优化器的种子结果，无需 GPU 或训练环境。
 
 ```bash
 python recheck_scores.py
 ```
 
-在原完整项目根目录，可使用以下命令。整个流程依赖既有 `data/`、`retrain/`、`src/`、`poa_typical/` 和 `poa_refine/` 及相应历史结果。PDF 和 Excel 外部复算使用 LibreOffice、Poppler 及中文字体。压缩包包含结果、逐条明细和本轮代码，独立复算可直接运行，重新训练需要完整项目。
+在原完整项目根目录，可使用以下命令。整个流程依赖既有 `data/`、`retrain/`、`src/`、`poa_typical/` 和 `poa_refine/` 及相应历史结果。PDF 和 Excel 外部复算使用 LibreOffice、Poppler 及中文字体。对比实验目录包含结果、逐条明细和本轮代码，独立复算可直接运行，重新训练需要完整项目。
 
 ```bash
 bash comparison_v4/run.sh verify

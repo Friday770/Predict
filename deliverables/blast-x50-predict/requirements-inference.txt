@@ -1,0 +1,6 @@
+# NumPy alone is enough for --model local.
+numpy==2.5.4
+# The tree models and blends additionally use XGBoost.
+xgboost-cpu==3.5.0
+# Required by --model monotone and --model all.
+scipy==1.18.1

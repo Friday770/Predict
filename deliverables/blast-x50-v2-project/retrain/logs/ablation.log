@@ -1,0 +1,27 @@
+ suite reference          model    n     rmse      mae       r2    bias_m  within_5cm
+  five  observed original_views 1960 0.082897 0.051117 0.811279 -0.002036    0.701020
+  five  observed     lite_views 1960 0.080695 0.049137 0.821175 -0.002952    0.708673
+  five  observed  bounded_views 1960 0.084301 0.053416 0.804831  0.002349    0.679592
+  five  observed        xgb_mix 1960 0.081739 0.050236 0.816513 -0.000301    0.706633
+  five  observed        old_xgb 1960 0.087112 0.054414 0.791602 -0.001664    0.663776
+  five  observed    bounded_xgb 1960 0.086952 0.056430 0.792367  0.001982    0.648469
+  five  observed          point 1960 0.073959 0.046520 0.849782 -0.003752    0.727551
+  five  observed           lite 1960 0.073977 0.046648 0.849710 -0.004013    0.723469
+replay  observed original_views   20 0.041644 0.029749 0.934316  0.012327    0.800000
+replay  observed     lite_views   20 0.040137 0.029519 0.938984  0.011869    0.800000
+replay  observed  bounded_views   20 0.042736 0.032489 0.930828  0.010930    0.800000
+replay  observed        xgb_mix   20 0.039510 0.029259 0.940876  0.011399    0.800000
+replay  observed        old_xgb   20 0.050660 0.039976 0.902797  0.023935    0.750000
+replay  observed    bounded_xgb   20 0.042321 0.033567 0.932162  0.016330    0.750000
+replay  observed          point   20 0.054934 0.034859 0.885705  0.015725    0.800000
+replay  observed           lite   20 0.051203 0.034201 0.900701  0.016268    0.800000
+         model metric    mean  median      sd     p10     p90  replay  at_or_better
+ bounded_views     r2 0.80148 0.82891 0.10676 0.64808 0.91576 0.93083            13
+   bounded_xgb     r2 0.78826 0.81643 0.11771 0.63289 0.91561 0.93216            11
+          lite     r2 0.84476 0.86188 0.08048 0.72033 0.93240 0.90070            48
+    lite_views     r2 0.81674 0.84347 0.10477 0.66748 0.92343 0.93898            10
+       old_xgb     r2 0.78940 0.81968 0.13540 0.61437 0.92145 0.90280            40
+original_views     r2 0.80645 0.82498 0.11020 0.66715 0.91765 0.93432            14
+         point     r2 0.84409 0.85879 0.08027 0.71895 0.93316 0.88570            71
+       xgb_mix     r2 0.81365 0.84314 0.10566 0.65372 0.92570 0.94088            10
+{'cases': 768, 'tree_fits': 11520, 'workers': 36, 'rmse_wins_over_original': 123, 'rmse_wins_over_paper': 142, 'replay_improvements': 9}

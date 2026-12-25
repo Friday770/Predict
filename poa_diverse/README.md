@@ -18,7 +18,7 @@
 
 - 本次主表固定使用原定种子 20260。改进 POA 的折外 RMSE 为 0.052357 m，原版同结构融合为 0.052334 m，差约 +0.022 mm。相对单独的原版 POA-XGBoost（0.060003 m）低 12.74%，差异包含局部回归与批内处理。原均值材料回归等强对照的误差更低。
 - 早先的优化器对比仅覆盖固定划分和前三次五折。在前三次五折的 12 种子汇总中，改进 POA 的内层网格最优命中率为 65.00%，原版为 17.78%。两者的平均折外 RMSE 分别为 0.053225 m 和 0.053278 m。命中率只衡量有限候选网格中的搜索效果。
-- [原第四轮对比实验压缩包](../comparison_v4/X50对比实验成果.zip)原样保留。其 40 次五折批量版采用原版 POA。新表中 `poa_diverse` 为选定模型，`original_batch` 为原版同结构对照，`poa` 为原版独立约束树。历史对照按划分、角色、工况编号合并，核对了 684 行点预测和 48 行区间指标。新表包含 49 个点预测方法或变体及 9 个区间方法或变体，消融固定本折已选参数。
+- [原第四轮对比实验目录](../comparison_v4/X50对比实验成果/)保留了原有的实验结果。其 40 次五折批量版采用原版 POA。新表中 `poa_diverse` 为选定模型，`original_batch` 为原版同结构对照，`poa` 为原版独立约束树。历史对照按划分、角色、工况编号合并，核对了 684 行点预测和 48 行区间指标。新表包含 49 个点预测方法或变体及 9 个区间方法或变体，消融固定本折已选参数。
 - 仅对固定的折外预测按工况、来源编号前缀或 E 成组配对重采样，各 50,000 次。差值方向为选定版减对照。训练使用 72 个 CPU 进程，沿用单线程 CPU 树实现。5 号 RTX 5090 用于[配对重采样](results/scores/resample.json)。
 
 ## 方法与数据
@@ -29,9 +29,9 @@
 4. 第二阶段重训两类 RQ-LightGBM，每类 19 个分位点。使用 TPE 选 32 组不同候选，按内层 WIS 选定残差标准化、训练增强、收缩与尺度修正。增强只在训练子集使用。全量导出的两类区间模型均选中不增强。见[搜索空间](results/search.json)、[点模型参数](results/scores/point_parameters.csv)和[区间参数](results/scores/interval_parameters.csv)。
 5. 外层种子为 612071 至 612090 和 732401 至 732420，内层为 8040、8041、8042。合并 200 个外折的预测后重算指标，前三次已包含在第一套 20 次中。重放所有 202 组点搜索和 404 组区间搜索，重拟合各折获选参数。固定划分与首 15 个外折的 3,840 个候选及 314 个留出预测均与旧版同种子改进 POA 记录一致。见[历史核对](results/scores/historical_match.csv)、[重拟合复核](results/verified.json)和[模型回读](results/model_reload.json)。
 
-## 从压缩包复现
+## 从研究目录复现
 
-在解压后的根目录运行。Linux 首先可用 `sha256sum -c MANIFEST.sha256` 校验压缩包内文件。原服务器运行 `source env.sh`，新环境推荐 Python 3.12 并安装 `python -m pip install -r requirements.txt`。只做预测时见[轻量说明](预测说明.md)。
+在仓库根目录或 V5 研究目录运行。使用独立研究目录时，Linux 下可先用 `sha256sum -c MANIFEST.sha256` 校验该目录的文件。原服务器运行 `source env.sh`，新环境推荐 Python 3.12 并安装 `python -m pip install -r requirements.txt`。只做预测时见[轻量说明](预测说明.md)。
 
 ```bash
 source env.sh
@@ -47,7 +47,7 @@ python -m poa_diverse.predict poa_diverse/examples/fixed_test.csv replay.csv --s
 python -m poa_diverse.train --workers 12 --reproduce reproduced_v5
 ```
 
-若需重建复核结果，请在解压副本执行下列命令。输出会刷新副本内的复核表、统计文件和报告，原压缩包可保留作比对。`verify` 重放每项优化器提议并重拟合获选模型。`score` 从存档的历史对照和新拟合预测构造对比表。`paired` 支持 GPU 或 CPU，报告生成 PDF 需 LibreOffice 和 Noto Sans CJK SC 字体。
+若需重建复核结果，请在研究目录的副本中执行下列命令。输出会刷新副本内的复核表、统计文件和报告，原目录可保留作比对。`verify` 重放每项优化器提议并重拟合获选模型。`score` 从存档的历史对照和新拟合预测构造对比表。`paired` 支持 GPU 或 CPU，报告生成 PDF 需 LibreOffice 和 Noto Sans CJK SC 字体。
 
 ```bash
 python -m poa_diverse.verify --workers 12

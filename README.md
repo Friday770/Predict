@@ -2,11 +2,11 @@
 
 ## 当前选定方案　V5 改进鹈鹕优化算法（POA-diverse）
 
-[完整研究包](deliverables/blast-x50-v5-project.zip) · [轻量预测包](deliverables/blast-x50-v5-predict.zip) · [SHA-256 校验清单](deliverables/SHA256SUMS-v5) · [两页报告 PDF](poa_diverse/results/X50改进POA实验存档.pdf) · [可编辑 Word](poa_diverse/results/X50改进POA实验存档.docx) · [Excel 复核表](poa_diverse/results/X50改进POA复核表.xlsx) · [实验与复现](poa_diverse/README.md) · [预测说明](poa_diverse/预测说明.md)
+[完整研究目录](deliverables/blast-x50-v5-project/) · [轻量预测目录](deliverables/blast-x50-v5-predict/) · [研究目录校验清单](deliverables/blast-x50-v5-project/MANIFEST.sha256) · [两页报告 PDF](poa_diverse/results/X50改进POA实验存档.pdf) · [可编辑 Word](poa_diverse/results/X50改进POA实验存档.docx) · [Excel 复核表](poa_diverse/results/X50改进POA复核表.xlsx) · [实验与复现](poa_diverse/README.md) · [预测说明](poa_diverse/预测说明.md)
 
 采用改进 POA 为方案二批量融合模型中的先验约束 XGBoost 选参，区间模型采用 TPE 与 RQ-LightGBM。40 次分组五折合并后，典型值 RMSE 为 0.052357 m，MAE 为 0.034696 m，R² 为 0.90966。相同点预测对单次实测的 R² 为 0.80830。固定划分训练和留出典型值 R² 分别为 0.98971、0.97251，仅供历史回放。
 
-选定版相对原版同结构模型的典型值折外 RMSE 高约 0.022 mm。[原版对比实验](comparison_v4/X50对比实验成果.zip)保留原始署名与成绩。新版本使用独立入口，以下各轮原有命令和数据继续保留。
+选定版相对原版同结构模型的典型值折外 RMSE 高约 0.022 mm。[原版对比实验](comparison_v4/X50对比实验成果/)保留原始署名与成绩。新版本使用独立入口，以下各轮原有命令和数据继续保留。
 
 ```bash
 source env.sh
@@ -18,25 +18,23 @@ python -m poa_diverse.predict poa_diverse/examples/fixed_test.csv v5_replay.csv 
 
 ## 从 GitHub 获取项目
 
-只需离线预测时，可直接下载 [V5 轻量预测包](deliverables/blast-x50-v5-predict.zip)，解压后按[预测说明](poa_diverse/预测说明.md)安装依赖。首次使用建议运行 `python -m poa_diverse.check`。
-
-五轮完整研究压缩包使用 [Git LFS](https://git-lfs.com/) 存储。安装 Git LFS 后，可用以下命令获取完整项目，并在 Linux 上验证 V5 的两个交付包。
+[五轮研究与预测文件夹](deliverables/)均可直接浏览。当前版本只需普通 Git，无需安装 Git LFS。首次获取时可以只克隆最新版本。
 
 ```bash
-git lfs install
-git clone https://github.com/Friday770/Predict.git
+git clone --depth 1 https://github.com/Friday770/Predict.git
 cd Predict
-git lfs pull
-(cd deliverables && sha256sum -c SHA256SUMS-v5)
+python3 deliverables/verify.py
 ```
 
-若只需要源代码、已训练模型和实验数据，克隆时使用 `GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/Friday770/Predict.git` 即可。后续可在仓库根目录运行 `git lfs pull --include="deliverables/blast-x50-v5-project.zip"` 单独下载 V5 研究压缩包。
+已有本地仓库时，在仓库根目录运行 `git pull --ff-only`。如之前只检出了部分目录，先确认所需目录在检出范围内。
+
+只做预测时，进入 [V5 轻量预测目录](deliverables/blast-x50-v5-predict/)，按[预测说明](deliverables/blast-x50-v5-predict/poa_diverse/预测说明.md)安装依赖和自检。需要复现实验时，使用 [V5 研究目录](deliverables/blast-x50-v5-project/)。每个目录都能独立复制，保留其中的相对路径即可。
 
 ## 第四轮　方案二的批量典型值与轻度处理单行模型
 
 [10 页实验报告](poa_refine/results/X50典型值预测与复核.pdf) · [可编辑 Word](poa_refine/results/X50典型值预测与复核.docx) · [Excel 复核表](poa_refine/results/X50典型值实验复核表.xlsx) · [98 组处理表](poa_refine/results/limited/full_train_98.csv) · [110 行处理记录](poa_refine/results/limited/full_observations_110.csv) · [运行与复现](poa_refine/README.md) · [预测说明](poa_refine/预测说明.md)
 
-[轻量预测包](deliverables/blast-x50-v4-predict.zip) · [精简数据包](deliverables/blast-x50-v4-data.zip) · [单目标训练表使用说明](deliverables/v4-data/README.md) · [完整研究包](deliverables/blast-x50-v4-project.zip) · [SHA-256 清单](deliverables/SHA256SUMS-v4) · [重复实测调整检验](repeat_check/README.md)
+[轻量预测目录](deliverables/blast-x50-v4-predict/) · [精简数据目录](deliverables/v4-data/) · [单目标训练表使用说明](deliverables/v4-data/README.md) · [完整研究目录](deliverables/blast-x50-v4-project/) · [研究目录校验清单](deliverables/blast-x50-v4-project/MANIFEST.sha256) · [重复实测调整检验](repeat_check/README.md)
 
 按原方案二的典型值评分，批量版 `batch` 的固定训练 R² 为 0.9897，固定测试 0.9726，三次分组五折 0.9091，两套 20 次五折为 0.9144 和 0.9052。它在 POA-XGBoost 上加入局部回归和同批预测处理。整体不保证单调性，固定测试用于历史回放。两套 20 次五折对单次实测的 R² 为 0.8092 和 0.8076。按 E 整组留出时模型外推较差。
 
@@ -54,7 +52,7 @@ python -m poa_refine.moderate poa_refine/examples/fixed_test.csv light_replay.cs
 
 [12 页实验报告](poa_typical/results/X50典型值两阶段实验报告.pdf) · [可编辑 Word](poa_typical/results/X50典型值两阶段实验报告.docx) · [Excel 复核表](poa_typical/results/X50论文方法实验复核.xlsx) · [处理后数据](poa_typical/results/adjusted/) · [运行与复现](poa_typical/README.md) · [离线预测](poa_typical/预测说明.md)
 
-[轻量预测包](deliverables/blast-x50-v3-predict.zip) · [完整研究包](deliverables/blast-x50-v3-project.zip) · [SHA-256 清单](deliverables/SHA256SUMS-v3)
+[轻量预测目录](deliverables/blast-x50-v3-predict/) · [完整研究目录](deliverables/blast-x50-v3-project/) · [研究目录校验清单](deliverables/blast-x50-v3-project/MANIFEST.sha256)
 
 论文的 POA 寻优单调 XGBoost，第二阶段用 TPE 寻优 RQ-LightGBM。主模型预测批内典型值时，固定训练 R² 为 0.9893，固定测试为 0.9518，三次分组五折为 0.8796，20 次分组五折为 0.8882。同一三次五折点预测与原始单次实测比较时 R² 为 0.7872。固定划分为历史回放。第三轮请用 `python -m poa_typical.predict poa_typical/examples/example.csv prediction_v3.csv`，默认加载 98 组全量版。下文两轮版本保留各自入口。
 
@@ -62,11 +60,13 @@ python -m poa_refine.moderate poa_refine/examples/fixed_test.csv light_replay.cs
 
 [六页简报](retrain/results/X50重训简报.pdf) · [Excel 复核表](retrain/results/X50重训结果.xlsx) · [修改版数据](retrain/processed/adjusted_only/README.md) · [逐条改动](retrain/processed/changes_110.csv) · [实验报告](retrain/实验报告.md) · [预测与快速重训](retrain/README.md)
 
-[结果与预测包](deliverables/blast-x50-v2-predict.zip) · [研究与复现包](deliverables/blast-x50-v2-project.zip) · [SHA-256 校验清单](deliverables/SHA256SUMS-v2)
+[结果与预测目录](deliverables/blast-x50-v2-predict/) · [研究与复现目录](deliverables/blast-x50-v2-project/) · [研究目录校验清单](deliverables/blast-x50-v2-project/MANIFEST.sha256)
 
 新版默认使用 `point` 预测原始工况均值，20 次五折 R² 为 0.8498。降离散后的 `consensus` 在按 E 均衡三折上预测平滑典型值时 R² 为 0.9262，同一预测对原工况均值为 0.8244。新版命令为 `python -m retrain.forecast examples/inputs.csv --model compare -o comparison_v2.csv`。下文及根目录 `predict.py` 保留第一轮设置。
 
 ## 第一轮　原始实测与预测基准
+
+[轻量预测目录](deliverables/blast-x50-predict/) · [完整研究目录](deliverables/blast-x50-project/)
 
 输入 7 项现场参数，输出 50% 通过粒径 X50，单位为米。已有训练好的模型，可直接离线预测。原始 [blast.csv](blast.csv) 的 110 条实测全部保留，按输入完全相同的记录形成 98 个工况。
 
@@ -103,7 +103,7 @@ python predict.py examples/inputs.csv --model xgb -o predictions_xgb.csv
 python predict.py examples/inputs.csv --model all -o comparison.csv
 ```
 
-在新机器只需解压预测包，在 Python 3.12 环境执行 `python -m pip install -r requirements-inference.txt`。仅运行默认模型时只需 NumPy。另见[离线预测说明](预测说明.md)。
+在新机器上进入预测目录，在 Python 3.12 环境执行 `python -m pip install -r requirements-inference.txt`。仅运行默认模型时只需 NumPy。另见[离线预测说明](预测说明.md)。
 
 输入文件为 UTF-8 CSV，表头参见 [examples/inputs.csv](examples/inputs.csv)。列顺序自由，可有额外列。样本编号可省略。七个数值必须为有限正数。示例的四条假设输入只用于测试接口，未用于训练或计分。
 

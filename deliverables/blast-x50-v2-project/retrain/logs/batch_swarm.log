@@ -1,0 +1,35 @@
+GPU 5 NVIDIA GeForce RTX 5090
+training size 65 tasks 120 elapsed 0.66
+training size 66 tasks 60 elapsed 0.75
+training size 98 tasks 60 elapsed 0.87
+design model   target reference    n    rmse     mae      r2   bias_m  within_5cm
+random   pso  bounded    target 1960 0.05945 0.03813 0.89288 -0.00367     0.76378
+random fixed  bounded    target 1960 0.05867 0.03784 0.89568 -0.00351     0.76684
+random   pso   graph9    target 1960 0.05052 0.03480 0.91748 -0.00246     0.76173
+random fixed   graph9    target 1960 0.04923 0.03370 0.92162 -0.00252     0.77041
+random   pso observed    target 1960 0.07719 0.04862 0.83637 -0.00420     0.71582
+random fixed observed    target 1960 0.07488 0.04680 0.84601 -0.00462     0.72806
+random   pso  robust3    target 1960 0.05041 0.03534 0.91149  0.00051     0.75612
+random fixed  robust3    target 1960 0.04957 0.03480 0.91441 -0.00085     0.76224
+random   pso  robust9    target 1960 0.04935 0.03450 0.91420  0.00078     0.74898
+random fixed  robust9    target 1960 0.04821 0.03378 0.91811 -0.00052     0.75867
+ range   pso  bounded    target 1960 0.06905 0.04312 0.85652 -0.00625     0.74031
+ range fixed  bounded    target 1960 0.06818 0.04187 0.86011 -0.00591     0.76071
+ range   pso   graph9    target 1960 0.06188 0.04017 0.87792 -0.00602     0.73163
+ range fixed   graph9    target 1960 0.05648 0.03680 0.89831 -0.00581     0.75051
+ range   pso observed    target 1960 0.08882 0.05488 0.78336 -0.00391     0.67959
+ range fixed observed    target 1960 0.08785 0.05519 0.78808 -0.00421     0.66735
+ range   pso  robust3    target 1960 0.05441 0.03719 0.89844 -0.00285     0.75204
+ range fixed  robust3    target 1960 0.05168 0.03505 0.90838 -0.00341     0.75204
+ range   pso  robust9    target 1960 0.05406 0.03604 0.89876 -0.00316     0.75918
+ range fixed  robust9    target 1960 0.04904 0.03267 0.91668 -0.00377     0.79541
+spread   pso  bounded    target 1960 0.06038 0.03817 0.88927 -0.00287     0.76224
+spread fixed  bounded    target 1960 0.06056 0.03858 0.88863 -0.00169     0.75306
+spread   pso   graph9    target 1960 0.05048 0.03381 0.91736 -0.00184     0.76837
+spread fixed   graph9    target 1960 0.05014 0.03351 0.91847 -0.00121     0.76939
+spread   pso observed    target 1960 0.07829 0.04900 0.83168 -0.00334     0.70561
+spread fixed observed    target 1960 0.07665 0.04777 0.83864 -0.00288     0.72143
+spread   pso  robust3    target 1960 0.04886 0.03480 0.91506  0.00052     0.74796
+spread fixed  robust3    target 1960 0.04845 0.03411 0.91650  0.00061     0.75765
+spread   pso  robust9    target 1960 0.04664 0.03311 0.92157  0.00065     0.75459
+spread fixed  robust9    target 1960 0.04611 0.03246 0.92336  0.00068     0.76224

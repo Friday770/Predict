@@ -11,6 +11,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DELIVERY = ROOT / "deliverables"
 COMPARISON = ROOT / "comparison_v4"
+HISTORY = COMPARISON / "X50对比实验成果"
+MANIFEST = HISTORY / "delivery.sha256"
 OLD = COMPARISON / "results"
 PREDICT = {
     "src": "weighted",
@@ -37,7 +39,6 @@ DATA = [
     "requirements.txt",
     "论文方法总结.md",
     "基于先验约束的XGBoost爆破块度预测与区间预测.pdf",
-    "comparison_v4/X50对比实验成果.zip",
 ]
 ARCHIVES = {
     "predict": "blast-x50-v5-predict.zip",
@@ -72,6 +73,15 @@ def sources(which):
     )
     if which == "project":
         members.update(ROOT / item for item in DATA)
+        members.add(MANIFEST)
+        for line in MANIFEST.read_text(encoding="utf-8").splitlines():
+            expected, name = line.split("  ", 1)
+            source = HISTORY / name
+            assert (
+                source.resolve().is_relative_to(HISTORY)
+                and digest_file(source) == expected
+            ), name
+            members.add(source)
         for folder in (*PREDICT, "comparison_v4"):
             members.update((ROOT / folder).glob("*.py"))
         members.update(HERE.glob("*.md"))
@@ -107,7 +117,7 @@ def intro(which):
     if which == "project":
         s += (
             "[两页实验报告](poa_diverse/results/X50改进POA实验存档.pdf) · [可编辑 Word](poa_diverse/results/X50改进POA实验存档.docx) · [Excel 复核表](poa_diverse/results/X50改进POA复核表.xlsx) · [实验与复现](poa_diverse/README.md)\n\n"
-            "当前方案为改进 POA 批量融合。原版 POA 的[历史对比存档](comparison_v4/X50对比实验成果.zip)原样保留，报告中的版本各自署名。\n\n"
+            "当前方案为改进 POA 批量融合。原版 POA 的[历史对比存档](comparison_v4/X50对比实验成果/)保留了原有的实验结果，报告中的版本各自署名。\n\n"
         )
     s += (
         "[预测说明](poa_diverse/预测说明.md) · [选定模型与参数](poa_diverse/selection.json)\n\n"
@@ -147,8 +157,8 @@ def validate(path, which):
                 assert sums["poa_diverse/" + name] == code
         if which == "project":
             assert (
-                sums["comparison_v4/X50对比实验成果.zip"]
-                == selection["previous_comparison_sha256"]
+                sums[MANIFEST.relative_to(ROOT).as_posix()]
+                == selection["previous_comparison_manifest_sha256"]
             )
             assert sums["blast.csv"] == selection["original_data_sha256"]
             assert len([n for n in names if n.endswith("/trace.csv")]) == 202

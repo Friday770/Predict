@@ -7,7 +7,6 @@ import json
 import math
 import shutil
 from pathlib import Path
-from zipfile import ZIP_DEFLATED, ZipFile
 
 FIELDS = ["s_b", "h_b", "b_d", "t_b", "pf", "x_b", "e_gpa"]
 HERE = Path(__file__).resolve().parent
@@ -169,15 +168,7 @@ def export(root, out):
     ]
     manifest = "".join(digest(out / n) + "  " + n + "\n" for n in names)
     (out / "MANIFEST.sha256").write_text(manifest, encoding="utf-8")
-    name = out.parent / "blast-x50-v4-data.zip"
-    with ZipFile(name, "w", compression=ZIP_DEFLATED) as z:
-        for k in [*names, "MANIFEST.sha256"]:
-            z.write(out / k, k)
-    with ZipFile(name) as z:
-        assert z.testzip() is None and len(z.namelist()) == 12
-        for k in names:
-            assert z.read(k) == (out / k).read_bytes()
-    print(info["test_batch"], info["test_lightmat"], name)
+    print(info["test_batch"], info["test_lightmat"], out)
 
 
 if __name__ == "__main__":
@@ -188,7 +179,5 @@ if __name__ == "__main__":
     dest = args.new_directory.resolve()
     if dest.exists() and dest != HERE:
         p.error("请使用一个新目录。")
-    if (dest.parent / "blast-x50-v4-data.zip").exists():
-        p.error("目标目录的上一级已存在 blast-x50-v4-data.zip。")
     dest.mkdir(parents=True, exist_ok=True)
     export(args.project.resolve(), dest)

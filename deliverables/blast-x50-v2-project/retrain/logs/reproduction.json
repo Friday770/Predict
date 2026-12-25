@@ -1,0 +1,74 @@
+{
+  "scope": "CSV, gzip, NPZ, UBJ and deployment manifests. Excludes benchmark timings, reports, run logs and device metadata.",
+  "first_run": [
+    {
+      "stage": "swarm/worker_0",
+      "device": "cuda",
+      "gpu": "5"
+    },
+    {
+      "stage": "swarm/worker_1",
+      "device": "cuda",
+      "gpu": "0"
+    },
+    {
+      "stage": "factors/search",
+      "device": "cuda",
+      "gpu": "5"
+    },
+    {
+      "stage": "batch/swarm_run",
+      "device": "cuda",
+      "gpu": "5"
+    },
+    {
+      "stage": "consensus/swarm_run",
+      "device": "cuda",
+      "gpu": "5"
+    }
+  ],
+  "second_run": [
+    {
+      "stage": "swarm/worker_0",
+      "device": "cuda",
+      "gpu": "5"
+    },
+    {
+      "stage": "swarm/worker_1",
+      "device": "cuda",
+      "gpu": "7"
+    },
+    {
+      "stage": "factors/search",
+      "device": "cuda",
+      "gpu": "5"
+    },
+    {
+      "stage": "batch/swarm_run",
+      "device": "cuda",
+      "gpu": "5"
+    },
+    {
+      "stage": "consensus/swarm_run",
+      "device": "cuda",
+      "gpu": "5"
+    }
+  ],
+  "identical_files": 2309,
+  "different_files": 0,
+  "counts": {
+    "models": 104,
+    "examples": 11,
+    "processed": 23,
+    "results": 2171
+  },
+  "combined_sha256": "3082df018ecf52525bc9514f6c95e699b982af3b26743d8c134f4e06fd4795ef",
+  "important": {
+    "retrain/results/scorecard.csv": "70a1bb1beeb25263dca35fea5db5cdd8aafd42a8682f4f18540a7cb111d237fa",
+    "retrain/processed/changes_110.csv": "7622a90d7a53a65ee32c9de91e7a140d3b3a2989d6c2986de31089b3f98e0a7d",
+    "retrain/models/final/manifest.json": "df9d2c0e130f631459a4cc40b133d9d30a1ad3877f4962325844aeff8c9f7443",
+    "retrain/results/consensus/swarm_predictions.csv.gz": "5edbcaeb2354ccd8361a54165f29859f4b2b484ba5eb56e59663aee82c4ad37d",
+    "retrain/results/review/common_predictions.csv.gz": "c2262c4ecacf04d63d0679e5f92225fdf9145f8481b6fc2650ce8bd1e3a05edb",
+    "retrain/results/tpe/trajectory.csv.gz": "2d695404882a75dd0f48dcd2165599fe1198d0b9eec1a9f6438bfca496b2baba"
+  }
+}

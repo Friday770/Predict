@@ -81,4 +81,4 @@ bash poa_refine/run.sh init "$study" --refs
 
 `all` 会进行开发集筛选、训练、汇总、重放与报告生成，耗时明显超过核心复现。相同版本和输入中断后可继续运行，已完成的点模型从各自的 `best.json` 恢复。需要重新评价现有研究包时，`score` 汇总，`verify` 重放并重拟合，`reports` 生成报告与复核表，`package` 在根目录 `deliverables` 生成并验证两个包。更改源数据、参数或代码后应另建目录。
 
-`WORKERS` 控制单线程树模型的进程数，`PREP_WORKERS` 控制数据准备和复核进程数。局部模型搜索、克里金与重采样使用可用 GPU。默认采样显存和利用率后优先用闲置的 5 号卡，也可设置 `BLAST_GPU=cpu`。不同硬件下并行浮点计算的末位可能不同。每个压缩包解压后可在其根目录运行 `sha256sum -c MANIFEST.sha256`。
+`WORKERS` 控制单线程树模型的进程数，`PREP_WORKERS` 控制数据准备和复核进程数。局部模型搜索、克里金与重采样使用可用 GPU。默认采样显存和利用率后优先用闲置的 5 号卡，也可设置 `BLAST_GPU=cpu`。不同硬件下并行浮点计算的末位可能不同。进入各交付目录后可运行 `sha256sum -c MANIFEST.sha256`。

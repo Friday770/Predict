@@ -11,9 +11,18 @@ __pycache__/
 results/paper_grid/cache/
 results/exploratory/cache/
 results/exploratory/calibration/cache/
-*.zip
-!deliverables/blast-x50*.zip
-!comparison_v4/X50对比实验成果.zip
+
+# Publish folders. Keep locally generated archives and their checks out of Git.
+*.[zZ][iI][pP]
+*.7z
+*.rar
+*.tar
+*.tar.*
+*.tgz
+*.tbz2
+*.txz
+/deliverables/SHA256SUMS*
+/deliverables/v*-check.json
 
 # Local environment files and credentials
 .env

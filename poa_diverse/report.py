@@ -299,8 +299,8 @@ def selection():
             "outcome": "within-batch typical X50 in m",
             "original_data_sha256": digest(ROOT.parent / "blast.csv"),
             "protocol_sha256": digest(ROOT / "选定方案.md"),
-            "previous_comparison_sha256": digest(
-                ROOT.parent / "comparison_v4" / "X50对比实验成果.zip"
+            "previous_comparison_manifest_sha256": digest(
+                ROOT.parent / "comparison_v4" / "X50对比实验成果" / "delivery.sha256"
             ),
             "first_stage": {
                 "algorithm": "constrained XGBoost + local regression + batch transform",

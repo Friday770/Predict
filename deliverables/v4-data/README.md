@@ -14,4 +14,4 @@
 - [行号映射与改动](row_map.csv)中的 data_row 从 1 起算，不计表头。同一数据集的两张表顺序相同。group 从 0 起算，members 保留原记录编号。同一工况可能因批次不同而有不同参考。
 - [固定模型预测](fixed_predictions.csv)中，将 batch、guarded、capmat 的输出和 typical_m 比较，将 lightmat 的输出和 light_m 比较。[独立计分](verified.json)列出固定训练与测试指标。这两份核查资料不要用作训练输入。
 
-在解压后的本目录中，可执行 `sha256sum -c MANIFEST.sha256`。使用 Python 3.12 重新导出时运行 `python export.py 完整研究包根目录 新目录`，上一级应无同名数据压缩包。
+在本目录中，可执行 `sha256sum -c MANIFEST.sha256`。使用 Python 3.12 重新导出时运行 `python export.py 完整研究目录 新目录`。

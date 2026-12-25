@@ -1,0 +1,26 @@
+suite          old         new metric  old_score  new_score     delta      p025      p975  better_fraction  n_groups  draws
+ five      old_xgb bounded_xgb   rmse   0.087112   0.086952 -0.000160 -0.006711  0.006801           0.5374        98  10000
+ five      old_xgb bounded_xgb    mae   0.054414   0.056430  0.002016 -0.001820  0.005970           0.1512        98  10000
+ five      old_xgb bounded_xgb     r2   0.791602   0.792367  0.000764 -0.029303  0.034349           0.5374        98  10000
+ five old_material       point   rmse   0.074259   0.073959 -0.000301 -0.002359  0.001128           0.6050        98  10000
+ five old_material       point    mae   0.046858   0.046520 -0.000338 -0.001301  0.000497           0.7677        98  10000
+ five old_material       point     r2   0.848559   0.849782  0.001223 -0.004587  0.010560           0.6050        98  10000
+ five      old_xgb       point   rmse   0.087112   0.073959 -0.013153 -0.023578 -0.002765           0.9932        98  10000
+ five      old_xgb       point    mae   0.054414   0.046520 -0.007894 -0.014784 -0.001509           0.9916        98  10000
+ five      old_xgb       point     r2   0.791602   0.849782  0.058180  0.011532  0.116485           0.9932        98  10000
+suite model  threshold_m    status    n  total  fraction  conditions  above_70cm    rmse     mae      r2   bias_m  within_5cm
+ five point        0.050 supported 1023   1960   0.52194          62           0 0.03342 0.02329 0.83341  0.00018     0.91789
+ five point        0.050   caution  937   1960   0.47806          62         100 0.10111 0.07188 0.73763 -0.00805     0.51974
+ five point        0.075 supported 1251   1960   0.63827          75           2 0.05124 0.03135 0.74507 -0.00502     0.84892
+ five point        0.075   caution  709   1960   0.36173          43          98 0.10242 0.07329 0.67407 -0.00151     0.51340
+ five point        0.100 supported 1443   1960   0.73622          96          46 0.07202 0.04220 0.80574 -0.00874     0.78448
+ five point        0.100   caution  517   1960   0.26378          35          54 0.07911 0.05859 0.76104  0.01018     0.56867
+  ten point        0.050 supported 1029   1960   0.52500          52           0 0.02624 0.02060 0.88480  0.00222     0.93586
+  ten point        0.050   caution  931   1960   0.47500          54         100 0.10224 0.07338 0.72625 -0.01008     0.50161
+  ten point        0.075 supported 1243   1960   0.63418          70           2 0.05036 0.03047 0.74111 -0.00539     0.85680
+  ten point        0.075   caution  717   1960   0.36582          41          98 0.10082 0.07201 0.66863 -0.00055     0.50907
+  ten point        0.100 supported 1407   1960   0.71786          91          59 0.07254 0.04159 0.82798 -0.01239     0.80242
+  ten point        0.100   caution  553   1960   0.28214          36          41 0.07409 0.05605 0.74548  0.01869     0.54430
+suite       model      range  conditions  predictions  mean_actual  mean_pred     rmse      mae        r2    bias_m  within_5cm
+ five bounded_xgb above_70cm           5          100        0.794   0.581981 0.244705 0.212019 -7.623361 -0.212019        0.00
+ five       point above_70cm           5          100        0.794   0.639989 0.202556 0.163346 -4.908539 -0.154011        0.34

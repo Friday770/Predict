@@ -1,0 +1,33 @@
+   version  mean_adjust_m  maximum_m  modified  within_e_sd_m
+  observed        0.00000    0.00000         0        0.08738
+      cell        0.01627    0.10000        53        0.06933
+     slope        0.01636    0.10000        98        0.07120
+slope_lite        0.00911    0.07743        98        0.07621
+train_version               model suite reference    n     rmse      mae       r2    bias_m  within_5cm
+   slope_lite boost_log_height_a3  five  observed 1960 0.074196 0.047537 0.848817 -0.003553    0.709694
+        slope boost_log_height_a3  five  observed 1960 0.074214 0.047507 0.848744 -0.002947    0.706122
+   slope_lite  soft_log_height_a3  five  observed 1960 0.074242 0.047183 0.848629 -0.003738    0.707653
+     observed            material  five  observed 1960 0.074259 0.046858 0.848559 -0.003579    0.719898
+   slope_lite            material  five  observed 1960 0.074267 0.046490 0.848526 -0.003386    0.723469
+     observed boost_log_height_a3  five  observed 1960 0.074277 0.047680 0.848487 -0.004061    0.711735
+        slope  soft_log_height_a3  five  observed 1960 0.074282 0.047118 0.848466 -0.003156    0.706122
+        slope  same_log_height_a3  five  observed 1960 0.074286 0.047758 0.848452 -0.002946    0.706633
+     observed  soft_log_height_a3  five  observed 1960 0.074299 0.047333 0.848395 -0.004209    0.708163
+   slope_lite  same_log_height_a3  five  observed 1960 0.074343 0.047791 0.848216 -0.003558    0.706633
+train_version               model suite reference    n     rmse      mae       r2    bias_m  within_5cm
+     observed                 xgb  five  observed 1960 0.087112 0.054414 0.791602 -0.001664    0.663776
+     observed            material  five  observed 1960 0.074259 0.046858 0.848559 -0.003579    0.719898
+     observed  same_log_height_a1  five  observed 1960 0.075269 0.048833 0.844412 -0.003950    0.695918
+     observed boost_log_volume_a1  five  observed 1960 0.075088 0.048223 0.845158 -0.004148    0.685714
+         cell                 xgb  five  observed 1960 0.085501 0.053295 0.799235 -0.001823    0.678061
+         cell            material  five  observed 1960 0.076523 0.047577 0.839186 -0.001685    0.717347
+         cell  same_log_height_a1  five  observed 1960 0.077303 0.049018 0.835891 -0.000957    0.691837
+         cell boost_log_volume_a1  five  observed 1960 0.077056 0.048523 0.836939 -0.001872    0.695408
+        slope                 xgb  five  observed 1960 0.086348 0.053393 0.795238 -0.003242    0.688265
+        slope            material  five  observed 1960 0.074412 0.046439 0.847937 -0.002974    0.726531
+        slope  same_log_height_a1  five  observed 1960 0.074716 0.048647 0.846690 -0.002631    0.689286
+        slope boost_log_volume_a1  five  observed 1960 0.074890 0.047820 0.845975 -0.003181    0.690816
+   slope_lite                 xgb  five  observed 1960 0.085974 0.053366 0.797011 -0.002959    0.676531
+   slope_lite            material  five  observed 1960 0.074267 0.046490 0.848526 -0.003386    0.723469
+   slope_lite  same_log_height_a1  five  observed 1960 0.074920 0.048677 0.845854 -0.003313    0.690306
+   slope_lite boost_log_volume_a1  five  observed 1960 0.074928 0.047967 0.845821 -0.003712    0.686224
