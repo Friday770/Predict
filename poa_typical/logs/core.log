@@ -1,0 +1,13 @@
+stage subset    target   N   rmse_m    mae_m       r2   picp80  mpiw80_m
+fixed   test typical_m  20 0.033205 0.027878 0.951813 1.000000  0.141825
+fixed   test    mean_m  20 0.059433 0.042049 0.866217      NaN       NaN
+fixed   test     x50_m  21 0.058296 0.041327 0.866334 0.904762  0.186821
+fixed  train typical_m  78 0.017860 0.012317 0.989297 1.000000  0.140967
+fixed  train    mean_m  78 0.077325 0.046600 0.846474      NaN       NaN
+fixed  train     x50_m  89 0.075850 0.047087 0.838576 0.955056  0.184483
+ full  train typical_m  98 0.021005 0.014746 0.984358 1.000000  0.125733
+ full  train    mean_m  98 0.075198 0.046564 0.844708      NaN       NaN
+ full  train     x50_m 110 0.074123 0.047314 0.836941 0.945455  0.176028
+   cv   test typical_m 294 0.060996 0.039693 0.879615 0.840136  0.136660
+   cv   test    mean_m 294 0.085937 0.054517 0.797186      NaN       NaN
+   cv   test     x50_m 330 0.084683 0.055291 0.787166 0.833333  0.183924

@@ -1,0 +1,31 @@
+refit replay files 25
+refit A files 13
+refit B files 13
+refit C files 13
+refit final files 35
+maximum reproduction error 2.220446049250313e-16
+         model  batch_n  median_ms  p95_ms  calls
+         point        1     0.6843  0.7748    120
+         point       98     1.6819  1.9035    120
+     consensus        1     0.7526  0.8434    120
+     consensus       98     1.9446  2.1425    120
+consensus_only        1     0.3975  0.4478    120
+consensus_only       98     0.9927  1.0928    120
+ consensus_pso        1     0.7918  0.8442    120
+ consensus_pso       98     2.0233  2.1433    120
+       xgb_mix        1     1.5078  1.6202    120
+       xgb_mix       98     4.7797  5.1674    120
+       tpe_xgb        1     0.7709  0.8161    120
+       tpe_xgb       98     1.3982  1.4981    120
+   typical_tpe        1     0.8940  0.9215    120
+   typical_tpe       98     1.7856  1.8551    120
+   bounded_xgb        1     0.1162  0.1325    120
+   bounded_xgb       98     0.2891  0.2991    120
+          lite        1     0.3503  0.3700    120
+          lite       98     0.8504  0.8592    120
+       typical        1     0.7397  0.7682    120
+       typical       98     1.8619  1.8815    120
+     point_pso        1     0.6638  0.6806    120
+     point_pso       98     1.6552  1.6754    120
+       compare        1     3.2805  3.3266    120
+       compare       98     9.4819  9.8952    120

@@ -1,0 +1,76 @@
+knnknn  137373  00  scorescore  0.1450590.131453  bestbest  0.1450590.131453
+
+knn 373 10 score 0.101955 best 0.097743
+knn 137 10 score 0.126367 best 0.096549
+knn 373 20 score 0.104264 best 0.095476
+knn 137 20 score 0.105539 best 0.096041
+knn 373 30 score 0.103868 best 0.091325
+knn 137 30 score 0.093212 best 0.085566
+knn 373 40 score 0.096086 best 0.091325
+knn 137 40 score 0.087755 best 0.085566
+knn 373 50 score 0.090361 best 0.090361
+knn 137 50 score 0.086198 best 0.085566
+knn 373 60 score 0.091604 best 0.090361
+knn 137 60 score 0.086308 best 0.085248
+knn 373 70 score 0.091965 best 0.090361
+knn 137 70 score 0.088035 best 0.085248
+knn 373 80 score 0.093805 best 0.090361
+knn 137 80 score 0.085349 best 0.085248
+knn 373 90 score 0.090759 best 0.089883
+knn 137 90 score 0.085183 best 0.085183
+knn 373 100 score 0.09025 best 0.089883
+knn 137 100 score 0.086412 best 0.085183
+knn 373 110 score 0.092734 best 0.089883
+knn 137 110 score 0.085777 best 0.085183
+knn_373 done 1.16 {'rmse': 0.09678479801784404, 'mae': 0.0622747461194535, 'r2': 0.7594759249346535} {'view': 'raw', 'target': 'sqrt', 'policy': 'median', 'n_neighbors': 5, 'weights': 'distance', 'p': 2, 'e_scale': 4.325506793771612, 'p_scale': 0.32427954355901417, 'geo_scale': 0.2618336711421829}
+finished knn_373
+knn_137 done 1.18 {'rmse': 0.09164490373183799, 'mae': 0.059334081401667176, 'r2': 0.7843443226676198} {'view': 'rock', 'target': 'log', 'policy': 'median', 'n_neighbors': 5, 'weights': 'distance', 'p': 2, 'e_scale': 1.5678340883892483, 'p_scale': 0.10586586608529948, 'geo_scale': 0.270332724140674}
+finished knn_137
+pilot_02 knn 1.0
+pilot_03 knn 1.0
+pilot_00 knn 1.0
+pilot_05 knn 1.0
+pilot_01 knn 1.1
+pilot_04 knn 1.1
+pilot_07 knn 1.1
+pilot_08 knn 1.1
+pilot_06 knn 1.1
+pilot_09 knn 1.1
+pilot_11 knn 0.9
+pilot_10 knn 0.9
+pilot_12 knn 0.9
+pilot_13 knn 0.9
+pilot_15 knn 0.9
+pilot_14 knn 0.9
+pilot_17 knn 0.9
+pilot_18 knn 0.9
+pilot_16 knn 0.9
+pilot_19 knn 0.9
+pilot_21 knn 0.8
+pilot_20 knn 0.9
+pilot_22 knn 0.9
+pilot_24 knn 0.8
+pilot_23 knn 0.9
+ name     rmse      mae       r2  criterion
+knn_8 0.105931 0.068660 0.711866   0.098477
+knn_1 0.107295 0.069599 0.704399   0.099756
+      name     rmse      mae        r2  criterion
+     paper 0.099573 0.062279  0.745420   0.092114
+    E-mean 0.100710 0.066488  0.739569   0.093866
+  CatBoost 0.102403 0.066695  0.730739   0.095262
+        RF 0.103678 0.067467  0.723994   0.096436
+     knn_8 0.105931 0.068660  0.711866   0.098477
+     knn_1 0.107295 0.069599  0.704399   0.099756
+     svr_1 0.108240 0.066156  0.699173   0.099823
+     svr_8 0.108345 0.066640  0.698587   0.100004
+     lgb_8 0.108678 0.067343  0.696733   0.100411
+     lgb_1 0.109780 0.068149  0.690550   0.101454
+ExtraTrees 0.108975 0.072308  0.695070   0.101642
+       XGB 0.109759 0.070505  0.690670   0.101908
+      gp_1 0.110696 0.068631  0.685367   0.102283
+      gp_8 0.111238 0.068379  0.682275   0.102666
+     xgb_1 0.112049 0.069433  0.677627   0.103526
+     xgb_8 0.112447 0.068912  0.675334   0.103740
+  LightGBM 0.111620 0.073811  0.680089   0.104058
+       SVR 0.120693 0.080700  0.625969   0.112694
+      Mean 0.200553 0.162180 -0.032773   0.192879

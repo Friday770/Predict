@@ -1,0 +1,180 @@
+GPU avg utilization [ 0. 99. 99.  0.  0. 99. 99.  0.] | minimum free MiB [20180.  9968. 22510. 12034. 10138. 22340. 23084. 32106.] | selected 7
+{'torch': '2.11.0+cu128', 'visible': '7', 'device': 'cuda', 'name': 'NVIDIA GeForce RTX 5090', 'start': 1798116327.727023, 'space': {'width': [4, 8, 12, 16, 24, 32], 'step_size': [0.002, 0.005, 0.01, 0.02, 0.04], 'l2': [0.0, 0.0003, 0.001, 0.01, 0.03], 'epochs': [40, 80, 160, 320]}, 'warm': array([[0, 3, 0, 1],
+       [1, 2, 2, 2],
+       [2, 4, 3, 0],
+       [3, 2, 3, 2],
+       [4, 1, 1, 3],
+       [5, 0, 4, 3]]), 'seed': 9941}
+cv_03_0 {'width': 8, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.079018 CPU max delta 4.303446488052032e-12 elapsed 14.03
+cv_03_1 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.081737 CPU max delta 2.383732100597058e-12 elapsed 0.96
+cv_03_2 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.095238 CPU max delta 8.343326030058051e-13 elapsed 0.87
+cv_03_3 {'width': 8, 'step_size': 0.04, 'l2': 0.0, 'epochs': 160} inner 0.080303 CPU max delta 2.4424906541753444e-15 elapsed 0.8
+cv_03_4 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.08217 CPU max delta 2.220446049250313e-16 elapsed 1.06
+cv_04_0 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.078473 CPU max delta 1.3869461135129768e-12 elapsed 0.92
+cv_04_1 {'width': 8, 'step_size': 0.04, 'l2': 0.01, 'epochs': 160} inner 0.085834 CPU max delta 4.996003610813204e-16 elapsed 0.89
+cv_04_2 {'width': 16, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.077751 CPU max delta 1.0253053961406522e-10 elapsed 1.12
+cv_04_3 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 160} inner 0.075905 CPU max delta 2.498001805406602e-16 elapsed 1.0
+cv_04_4 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.087666 CPU max delta 3.9137010299228336e-10 elapsed 1.48
+cv_05_0 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.085138 CPU max delta 6.070310920591737e-12 elapsed 1.4
+cv_05_1 {'width': 24, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.07889 CPU max delta 9.992007221626409e-16 elapsed 0.94
+cv_05_2 {'width': 16, 'step_size': 0.01, 'l2': 0.01, 'epochs': 320} inner 0.088544 CPU max delta 2.498001805406602e-16 elapsed 1.0
+cv_05_3 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.063696 CPU max delta 9.43689570931383e-16 elapsed 1.08
+cv_05_4 {'width': 12, 'step_size': 0.04, 'l2': 0.0, 'epochs': 160} inner 0.075834 CPU max delta 4.440892098500626e-16 elapsed 0.87
+cv_06_0 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.076369 CPU max delta 4.160866096114546e-11 elapsed 0.99
+cv_06_1 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.08472 CPU max delta 7.216449660063518e-16 elapsed 0.97
+cv_06_2 {'width': 8, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.069295 CPU max delta 5.551115123125783e-16 elapsed 1.0
+cv_06_3 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.092163 CPU max delta 2.220446049250313e-16 elapsed 0.98
+cv_06_4 {'width': 8, 'step_size': 0.01, 'l2': 0.01, 'epochs': 320} inner 0.085578 CPU max delta 2.275291066666796e-12 elapsed 0.95
+cv_07_0 {'width': 8, 'step_size': 0.02, 'l2': 0.0003, 'epochs': 160} inner 0.090843 CPU max delta 2.275957200481571e-15 elapsed 0.8
+cv_07_1 {'width': 4, 'step_size': 0.02, 'l2': 0.0003, 'epochs': 320} inner 0.08485 CPU max delta 1.2212453270876722e-15 elapsed 1.26
+cv_07_2 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.095301 CPU max delta 6.50153153536337e-10 elapsed 1.23
+cv_07_3 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.087956 CPU max delta 1.3450351943333771e-12 elapsed 1.06
+cv_07_4 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 160} inner 0.095211 CPU max delta 3.3306690738754696e-16 elapsed 0.78
+cv_08_0 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.076268 CPU max delta 1.6431300764452317e-14 elapsed 1.26
+cv_08_1 {'width': 32, 'step_size': 0.005, 'l2': 0.0, 'epochs': 320} inner 0.082809 CPU max delta 2.220446049250313e-16 elapsed 0.94
+cv_08_2 {'width': 8, 'step_size': 0.02, 'l2': 0.0, 'epochs': 160} inner 0.083475 CPU max delta 2.1094237467877974e-15 elapsed 0.8
+cv_08_3 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 160} inner 0.090284 CPU max delta 8.881784197001252e-16 elapsed 0.87
+cv_08_4 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.079097 CPU max delta 8.415490526658687e-14 elapsed 0.97
+cv_09_0 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.083384 CPU max delta 2.7755575615628914e-16 elapsed 1.15
+cv_09_1 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.080709 CPU max delta 5.557221349761221e-13 elapsed 1.39
+cv_09_2 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.082642 CPU max delta 9.137801626479813e-12 elapsed 1.57
+cv_09_3 {'width': 32, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.085519 CPU max delta 8.049116928532385e-16 elapsed 1.33
+cv_09_4 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.090645 CPU max delta 6.339373470609644e-14 elapsed 0.97
+cv_10_0 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.077567 CPU max delta 1.1102230246251565e-15 elapsed 1.0
+cv_10_1 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.079302 CPU max delta 3.181224728088239e-11 elapsed 0.99
+cv_10_2 {'width': 24, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.089004 CPU max delta 7.590494899289979e-11 elapsed 0.91
+cv_10_3 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.087503 CPU max delta 4.4853010194856324e-14 elapsed 0.88
+cv_10_4 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 160} inner 0.090119 CPU max delta 3.885780586188048e-16 elapsed 0.8
+cv_11_0 {'width': 8, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 160} inner 0.075833 CPU max delta 1.7541523789077473e-14 elapsed 0.85
+cv_11_1 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.096502 CPU max delta 6.661338147750939e-16 elapsed 0.89
+cv_11_2 {'width': 8, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.086363 CPU max delta 8.122920114317367e-10 elapsed 0.93
+cv_11_3 {'width': 8, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.081097 CPU max delta 2.3869795029440866e-15 elapsed 1.14
+cv_11_4 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.078578 CPU max delta 4.440892098500626e-16 elapsed 0.92
+cv_12_0 {'width': 8, 'step_size': 0.04, 'l2': 0.0, 'epochs': 160} inner 0.078114 CPU max delta 2.531308496145357e-14 elapsed 1.03
+cv_12_1 {'width': 8, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.08414 CPU max delta 4.440892098500626e-16 elapsed 1.3
+cv_12_2 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.086428 CPU max delta 2.6737192182491043e-09 elapsed 1.32
+cv_12_3 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.072197 CPU max delta 2.2110091535409993e-13 elapsed 1.31
+cv_12_4 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.083311 CPU max delta 3.9570491328078106e-10 elapsed 1.45
+cv_13_0 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.092672 CPU max delta 1.7996835133260447e-09 elapsed 0.95
+cv_13_1 {'width': 32, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.082797 CPU max delta 3.885780586188048e-16 elapsed 1.23
+cv_13_2 {'width': 24, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.084402 CPU max delta 1.0379850590158668e-09 elapsed 1.41
+cv_13_3 {'width': 8, 'step_size': 0.02, 'l2': 0.0003, 'epochs': 160} inner 0.078434 CPU max delta 6.661338147750939e-16 elapsed 1.3
+cv_13_4 {'width': 8, 'step_size': 0.02, 'l2': 0.0, 'epochs': 160} inner 0.08194 CPU max delta 1.3322676295501878e-15 elapsed 1.31
+cv_14_0 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.071779 CPU max delta 3.3306690738754696e-16 elapsed 1.34
+cv_14_1 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.091911 CPU max delta 4.773959005888173e-15 elapsed 1.5
+cv_14_2 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.089651 CPU max delta 2.5749702370347904e-10 elapsed 1.48
+cv_14_3 {'width': 24, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.07715 CPU max delta 3.081116889402935e-09 elapsed 1.47
+cv_14_4 {'width': 16, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.086226 CPU max delta 5.273559366969494e-16 elapsed 1.51
+cv_15_0 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.08198 CPU max delta 9.35918009759007e-14 elapsed 1.5
+cv_15_1 {'width': 24, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.093062 CPU max delta 2.9792657230132136e-10 elapsed 1.27
+cv_15_2 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.089317 CPU max delta 2.7755575615628914e-16 elapsed 0.96
+cv_15_3 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.07277 CPU max delta 6.328271240363392e-15 elapsed 0.99
+cv_15_4 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.077392 CPU max delta 6.106226635438361e-16 elapsed 0.79
+cv_16_0 {'width': 24, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 160} inner 0.08668 CPU max delta 1.3322676295501878e-15 elapsed 0.8
+cv_16_1 {'width': 16, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.074972 CPU max delta 1.370486391039094e-09 elapsed 0.98
+cv_16_2 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.079794 CPU max delta 4.996003610813204e-16 elapsed 0.82
+cv_16_3 {'width': 12, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 320} inner 0.076362 CPU max delta 6.661338147750939e-16 elapsed 1.0
+cv_16_4 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.080132 CPU max delta 8.587982547325623e-10 elapsed 1.06
+cv_17_0 {'width': 8, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 160} inner 0.088867 CPU max delta 2.7122748491592574e-13 elapsed 0.84
+cv_17_1 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.085883 CPU max delta 2.4812374377347624e-12 elapsed 1.06
+cv_17_2 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.092729 CPU max delta 1.7208456881689926e-15 elapsed 0.89
+cv_17_3 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.074514 CPU max delta 5.0826454156549516e-11 elapsed 0.91
+cv_17_4 {'width': 24, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.088669 CPU max delta 7.771561172376096e-16 elapsed 0.8
+cv_18_0 {'width': 16, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.075757 CPU max delta 3.27494503737924e-10 elapsed 0.96
+cv_18_1 {'width': 4, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.078492 CPU max delta 3.3306690738754696e-16 elapsed 0.97
+cv_18_2 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.088457 CPU max delta 8.355255376457649e-11 elapsed 1.01
+cv_18_3 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.089698 CPU max delta 6.38378239159465e-16 elapsed 0.91
+cv_18_4 {'width': 8, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.08495 CPU max delta 2.1463189558978968e-10 elapsed 0.85
+cv_19_0 {'width': 8, 'step_size': 0.04, 'l2': 0.0, 'epochs': 160} inner 0.082488 CPU max delta 8.285039321265231e-14 elapsed 0.81
+cv_19_1 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.087794 CPU max delta 9.38869537669973e-11 elapsed 1.0
+cv_19_2 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.075545 CPU max delta 2.0539125955565396e-15 elapsed 0.95
+cv_19_3 {'width': 24, 'step_size': 0.02, 'l2': 0.0003, 'epochs': 320} inner 0.080837 CPU max delta 7.376710353668159e-12 elapsed 1.0
+cv_19_4 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.074771 CPU max delta 6.813727360110988e-11 elapsed 1.05
+fresh_00_0 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.080294 CPU max delta 1.609823385706477e-15 elapsed 0.92
+fresh_00_1 {'width': 4, 'step_size': 0.04, 'l2': 0.0, 'epochs': 320} inner 0.075908 CPU max delta 1.637578961322106e-14 elapsed 1.03
+fresh_00_2 {'width': 24, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.085891 CPU max delta 2.5648372314890366e-12 elapsed 1.26
+fresh_00_3 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.080656 CPU max delta 3.3306690738754696e-16 elapsed 1.36
+fresh_00_4 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.079465 CPU max delta 3.885780586188048e-16 elapsed 1.38
+fresh_01_0 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.086498 CPU max delta 8.43769498715119e-15 elapsed 1.08
+fresh_01_1 {'width': 8, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.081112 CPU max delta 6.106226635438361e-16 elapsed 0.86
+fresh_01_2 {'width': 8, 'step_size': 0.01, 'l2': 0.01, 'epochs': 320} inner 0.097543 CPU max delta 2.220446049250313e-16 elapsed 0.99
+fresh_01_3 {'width': 8, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.080804 CPU max delta 6.274508690395919e-12 elapsed 0.95
+fresh_01_4 {'width': 24, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.089616 CPU max delta 7.760625475583538e-12 elapsed 0.96
+fresh_02_0 {'width': 24, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.072736 CPU max delta 7.494005416219807e-16 elapsed 1.0
+fresh_02_1 {'width': 8, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.089452 CPU max delta 2.1362911439837262e-11 elapsed 1.11
+fresh_02_2 {'width': 8, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.079904 CPU max delta 2.431665979685249e-13 elapsed 0.97
+fresh_02_3 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.07707 CPU max delta 3.1086244689504383e-15 elapsed 1.05
+fresh_02_4 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.088959 CPU max delta 3.357222833066942e-11 elapsed 0.9
+fresh_03_0 {'width': 8, 'step_size': 0.02, 'l2': 0.001, 'epochs': 160} inner 0.081224 CPU max delta 8.604228440844963e-16 elapsed 0.9
+fresh_03_1 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.085188 CPU max delta 1.5316914403484816e-12 elapsed 0.92
+fresh_03_2 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.091703 CPU max delta 3.3306690738754696e-16 elapsed 0.93
+fresh_03_3 {'width': 12, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.079428 CPU max delta 1.0269562977782698e-15 elapsed 0.94
+fresh_03_4 {'width': 32, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.085445 CPU max delta 3.0531133177191805e-16 elapsed 1.01
+fresh_04_0 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.076961 CPU max delta 2.871065052367783e-10 elapsed 1.13
+fresh_04_1 {'width': 24, 'step_size': 0.01, 'l2': 0.001, 'epochs': 320} inner 0.091317 CPU max delta 9.43689570931383e-16 elapsed 0.98
+fresh_04_2 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.090042 CPU max delta 4.867772851468999e-12 elapsed 0.99
+fresh_04_3 {'width': 12, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.091522 CPU max delta 5.551115123125783e-16 elapsed 1.03
+fresh_04_4 {'width': 8, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.086814 CPU max delta 2.613602390066916e-10 elapsed 0.94
+fresh_05_0 {'width': 24, 'step_size': 0.01, 'l2': 0.01, 'epochs': 320} inner 0.092519 CPU max delta 2.220446049250313e-16 elapsed 0.91
+fresh_05_1 {'width': 8, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 80} inner 0.071014 CPU max delta 7.771561172376096e-16 elapsed 0.78
+fresh_05_2 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.083251 CPU max delta 6.661338147750939e-16 elapsed 0.99
+fresh_05_3 {'width': 8, 'step_size': 0.02, 'l2': 0.0, 'epochs': 160} inner 0.076592 CPU max delta 6.661338147750939e-16 elapsed 0.83
+fresh_05_4 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.0806 CPU max delta 5.551115123125783e-16 elapsed 0.93
+fresh_06_0 {'width': 12, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.09471 CPU max delta 4.996003610813204e-16 elapsed 1.09
+fresh_06_1 {'width': 8, 'step_size': 0.02, 'l2': 0.001, 'epochs': 160} inner 0.073697 CPU max delta 6.938893903907228e-16 elapsed 0.81
+fresh_06_2 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.077095 CPU max delta 1.3129497489217101e-12 elapsed 1.07
+fresh_06_3 {'width': 12, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 320} inner 0.074687 CPU max delta 7.165934512443073e-13 elapsed 1.07
+fresh_06_4 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.085593 CPU max delta 1.2200351839908308e-11 elapsed 1.01
+fresh_07_0 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.093854 CPU max delta 1.4432899320127035e-15 elapsed 1.38
+fresh_07_1 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.08329 CPU max delta 6.687217446454952e-11 elapsed 0.93
+fresh_07_2 {'width': 8, 'step_size': 0.02, 'l2': 0.0003, 'epochs': 320} inner 0.081499 CPU max delta 1.4164563966190258e-10 elapsed 0.97
+fresh_07_3 {'width': 16, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.08466 CPU max delta 4.440892098500626e-16 elapsed 1.04
+fresh_07_4 {'width': 8, 'step_size': 0.01, 'l2': 0.0, 'epochs': 160} inner 0.079596 CPU max delta 2.220446049250313e-16 elapsed 0.75
+fresh_08_0 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.073544 CPU max delta 2.220446049250313e-16 elapsed 1.17
+fresh_08_1 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.092204 CPU max delta 3.885780586188048e-16 elapsed 1.23
+fresh_08_2 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 160} inner 0.088269 CPU max delta 3.885780586188048e-16 elapsed 0.9
+fresh_08_3 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.093298 CPU max delta 2.7755575615628914e-16 elapsed 1.03
+fresh_08_4 {'width': 8, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.084743 CPU max delta 1.3840101287243556e-10 elapsed 0.86
+fresh_09_0 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.08732 CPU max delta 3.569922135682191e-13 elapsed 0.95
+fresh_09_1 {'width': 8, 'step_size': 0.01, 'l2': 0.01, 'epochs': 320} inner 0.069631 CPU max delta 2.220446049250313e-16 elapsed 0.89
+fresh_09_2 {'width': 8, 'step_size': 0.04, 'l2': 0.001, 'epochs': 80} inner 0.088297 CPU max delta 2.7755575615628914e-16 elapsed 0.85
+fresh_09_3 {'width': 8, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.078275 CPU max delta 2.900440998487852e-11 elapsed 0.81
+fresh_09_4 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.086783 CPU max delta 2.895793604906771e-10 elapsed 1.02
+fresh_10_0 {'width': 32, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.093883 CPU max delta 4.440892098500626e-16 elapsed 1.44
+fresh_10_1 {'width': 16, 'step_size': 0.01, 'l2': 0.001, 'epochs': 320} inner 0.075035 CPU max delta 3.885780586188048e-16 elapsed 1.43
+fresh_10_2 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.086778 CPU max delta 1.1102230246251565e-15 elapsed 1.23
+fresh_10_3 {'width': 8, 'step_size': 0.02, 'l2': 0.0, 'epochs': 160} inner 0.074553 CPU max delta 3.885780586188048e-16 elapsed 0.79
+fresh_10_4 {'width': 8, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 160} inner 0.078974 CPU max delta 1.0409173523129311e-12 elapsed 0.83
+fresh_11_0 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.085413 CPU max delta 3.163469486366921e-12 elapsed 0.9
+fresh_11_1 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.081618 CPU max delta 1.4710455076283324e-15 elapsed 0.74
+fresh_11_2 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.072168 CPU max delta 1.153577233736769e-12 elapsed 0.9
+fresh_11_3 {'width': 4, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.085627 CPU max delta 7.271960811294775e-15 elapsed 1.23
+fresh_11_4 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.078866 CPU max delta 5.717648576819556e-15 elapsed 1.47
+fresh_12_0 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.086298 CPU max delta 4.440892098500626e-16 elapsed 1.25
+fresh_12_1 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.091165 CPU max delta 7.560618797697316e-14 elapsed 1.52
+fresh_12_2 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.070675 CPU max delta 1.777744618181032e-13 elapsed 0.98
+fresh_12_3 {'width': 24, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.089352 CPU max delta 2.5041330120600946e-11 elapsed 1.39
+fresh_12_4 {'width': 8, 'step_size': 0.01, 'l2': 0.01, 'epochs': 320} inner 0.074401 CPU max delta 9.736655925962623e-14 elapsed 1.43
+fresh_13_0 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.075714 CPU max delta 7.077810559863451e-12 elapsed 0.91
+fresh_13_1 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.077625 CPU max delta 8.216216595968717e-11 elapsed 0.94
+fresh_13_2 {'width': 8, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 160} inner 0.066388 CPU max delta 1.426636586643326e-14 elapsed 0.86
+fresh_13_3 {'width': 8, 'step_size': 0.01, 'l2': 0.001, 'epochs': 320} inner 0.089255 CPU max delta 3.3306690738754696e-16 elapsed 1.0
+fresh_13_4 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.091794 CPU max delta 1.7678242203444938e-10 elapsed 0.96
+fresh_14_0 {'width': 8, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 320} inner 0.086181 CPU max delta 6.77079892152932e-09 elapsed 1.04
+fresh_14_1 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 160} inner 0.078073 CPU max delta 9.43689570931383e-16 elapsed 0.75
+fresh_14_2 {'width': 8, 'step_size': 0.04, 'l2': 0.0003, 'epochs': 80} inner 0.084111 CPU max delta 2.220446049250313e-16 elapsed 0.76
+fresh_14_3 {'width': 16, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.076369 CPU max delta 5.551115123125783e-16 elapsed 1.05
+fresh_14_4 {'width': 24, 'step_size': 0.02, 'l2': 0.001, 'epochs': 320} inner 0.093995 CPU max delta 1.1934897514720433e-14 elapsed 1.1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/point.py", line 57, in <module>
+    main()
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/point.py", line 53, in main
+    bp([k for k,m in jobs])
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/point.py", line 33, in bp
+    neural.solve(key,device,False)
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/neural.py", line 163, in solve
+    assert err < 1e-7, err
+           ^^^^^^^^^^
+AssertionError: 1.0950148190969067e-07

@@ -1,0 +1,28 @@
+cached 1 of 136 s 0.9
+cached 16 of 136 s 1.1
+cached 31 of 136 s 1.8
+cached 46 of 136 s 2.5
+cached 61 of 136 s 3.2
+cached 76 of 136 s 3.8
+cached 91 of 136 s 4.5
+cached 106 of 136 s 4.7
+cached 121 of 136 s 5.4
+cached 136 of 136 s 6.1
+Avg util [ 0.   0.   0.   0.   0.  91.4 84.6  0. ] | min free MiB [32106. 19652. 32106. 12134. 10284.  9826. 25626. 32106.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+ suite estimator     rmse      mae       r2
+  near       xgb 0.084678 0.054422 0.803081
+  near  constant 0.080453 0.050848 0.822245
+  near    linear 0.080663 0.049884 0.821315
+  near     equal 0.076687 0.048952 0.838494
+  near pso_blend 0.079392 0.050188 0.826900
+prefix       xgb 0.152262 0.112578 0.363314
+prefix  constant 0.137062 0.101435 0.484089
+prefix    linear 0.130176 0.098982 0.534628
+prefix     equal 0.123005 0.091305 0.584483
+prefix pso_blend 0.123051 0.090614 0.584176
+repeat       xgb 0.087112 0.054414 0.791602
+repeat  constant 0.078767 0.048557 0.829615
+repeat    linear 0.078963 0.047070 0.828766
+repeat     equal 0.076860 0.047751 0.837767
+repeat pso_blend 0.078693 0.048160 0.829934

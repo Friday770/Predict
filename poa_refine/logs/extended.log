@@ -1,0 +1,27 @@
+   scope  method            target    N  picp80  mpiw80  picp95  mpiw95     wis
+    cv20   batch typical_for_event 2200 0.71636 0.12733 0.87636 0.20041 0.02377
+    cv20   batch           typical 1960 0.85561 0.12792 0.95204 0.20209 0.01488
+    cv20   batch             event 2200 0.83455 0.17058 0.93818 0.30995 0.02306
+    cv20 guarded typical_for_event 2200 0.74955 0.13674 0.86864 0.20870 0.02549
+    cv20 guarded           typical 1960 0.86429 0.13783 0.94337 0.21004 0.01598
+    cv20 guarded             event 2200 0.81773 0.16585 0.92182 0.30454 0.02472
+ fresh20   batch typical_for_event 2200 0.71545 0.12784 0.86955 0.19991 0.02386
+ fresh20   batch           typical 1960 0.84898 0.12826 0.94490 0.20106 0.01551
+ fresh20   batch             event 2200 0.82818 0.17120 0.93682 0.30714 0.02331
+balanced   batch typical_for_event 2200 0.71227 0.12106 0.86773 0.19228 0.02452
+balanced   batch           typical 1960 0.86990 0.12144 0.96173 0.19299 0.01314
+balanced   batch             event 2200 0.84273 0.17445 0.94318 0.30974 0.02315
+    near   batch typical_for_event  550 0.69818 0.12579 0.84727 0.19993 0.02480
+    near   batch           typical  490 0.79592 0.12686 0.92245 0.20140 0.01624
+    near   batch             event  550 0.81636 0.17221 0.93636 0.31579 0.02319
+interval 100 / 880
+interval 200 / 880
+interval 300 / 880
+interval 400 / 880
+interval 500 / 880
+interval 600 / 880
+interval 700 / 880
+interval 800 / 880
+interval 880 / 880
+interval largest refit error 0.0
+{'rows': 1881, 'sklearn_max_difference': np.float64(2.220446049250313e-16), 'verified_core_point': 60, 'verified_core_distributions': 40}

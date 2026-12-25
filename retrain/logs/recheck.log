@@ -1,0 +1,45 @@
+   suite        model    n reference    rmse     mae       r2   bias_m  within_5cm
+    five        point 1960  observed 0.07396 0.04652  0.84978 -0.00375     0.72755
+    five         lite 1960  observed 0.07398 0.04665  0.84971 -0.00401     0.72347
+    five old_material 1960  observed 0.07426 0.04686  0.84856 -0.00358     0.71990
+    five   continuous 1960  observed 0.07398 0.04660  0.84969 -0.00374     0.72908
+    five  bounded_xgb 1960  observed 0.08695 0.05643  0.79237  0.00198     0.64847
+    five      old_xgb 1960  observed 0.08711 0.05441  0.79160 -0.00166     0.66378
+     loo        point   98  observed 0.07144 0.04465  0.85985 -0.00413     0.72449
+     loo         lite   98  observed 0.07114 0.04465  0.86101 -0.00422     0.73469
+     loo old_material   98  observed 0.07232 0.04518  0.85638 -0.00413     0.73469
+     loo   continuous   98  observed 0.07147 0.04475  0.85971 -0.00410     0.72449
+     loo  bounded_xgb   98  observed 0.08403 0.05416  0.80610  0.00165     0.69388
+     loo      old_xgb   98  observed 0.08277 0.05100  0.81185 -0.00343     0.68367
+previous        point  490  observed 0.07478 0.04645  0.84644 -0.00304     0.73265
+previous         lite  490  observed 0.07462 0.04662  0.84710 -0.00328     0.73061
+previous old_material  490  observed 0.07518 0.04670  0.84479 -0.00298     0.72857
+previous   continuous  490  observed 0.07482 0.04653  0.84628 -0.00303     0.73265
+previous  bounded_xgb  490  observed 0.08578 0.05550  0.79794  0.00319     0.64694
+previous      old_xgb  490  observed 0.08684 0.05440  0.79291 -0.00113     0.66939
+previous    first_pso  490  observed 0.08193 0.04865  0.81567 -0.00379     0.70408
+  replay        point   20  observed 0.05493 0.03486  0.88570  0.01573     0.80000
+  replay         lite   20  observed 0.05120 0.03420  0.90070  0.01627     0.80000
+  replay old_material   20  observed 0.05845 0.03759  0.87062  0.01390     0.80000
+  replay   continuous   20  observed 0.05443 0.03429  0.88777  0.01516     0.85000
+  replay  bounded_xgb   20  observed 0.04232 0.03357  0.93216  0.01633     0.75000
+  replay      old_xgb   20  observed 0.05066 0.03998  0.90280  0.02394     0.75000
+unseen_e        point   98  observed 0.18428 0.13008  0.06744 -0.03715     0.27551
+unseen_e         lite   98  observed 0.18676 0.13201  0.04212 -0.03822     0.26531
+unseen_e old_material   98  observed 0.18386 0.13032  0.07169 -0.03562     0.27551
+unseen_e   continuous   98  observed 0.18437 0.13019  0.06651 -0.03713     0.27551
+unseen_e  bounded_xgb   98  observed 0.22916 0.16090 -0.44215 -0.02640     0.41837
+unseen_e      old_xgb   98  observed 0.21362 0.15623 -0.25321 -0.01836     0.30612
+     model feature  change    n   mean_m  median_m    p95_m    max_m
+     point       e    0.01 3920 0.069727  0.035511 0.261290 0.460152
+     point      xb    0.01 3920 0.008319  0.001682 0.044042 0.101313
+continuous       e    0.01 3920 0.000113  0.000009 0.000663 0.001909
+continuous      xb    0.01 3920 0.002266  0.000672 0.008804 0.038545
+              rmse_mean  rmse_median  rmse_std  mae_mean  mae_median  mae_std  r2_mean  r2_median   r2_std
+model                                                                                                     
+bounded_xgb     0.07659      0.07491   0.02486   0.05159     0.04937  0.01320  0.78826    0.81643  0.11771
+continuous      0.06617      0.06393   0.02076   0.04290     0.04039  0.01123  0.84365    0.85858  0.08028
+lite            0.06598      0.06355   0.02079   0.04278     0.04033  0.01106  0.84476    0.86188  0.08048
+old_material    0.06660      0.06461   0.02048   0.04311     0.04073  0.01120  0.84123    0.85440  0.08040
+old_xgb         0.07554      0.07082   0.02597   0.04914     0.04620  0.01395  0.78940    0.81968  0.13540
+point           0.06607      0.06377   0.02079   0.04272     0.04023  0.01123  0.84409    0.85879  0.08027

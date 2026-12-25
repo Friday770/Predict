@@ -1,0 +1,36 @@
+calibration tasks 1727
+CUDA_VISIBLE_DEVICES 5 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=c3cf8623-2ab1-5d74-e6b8-aa9ffef8a815, pci_bus_id=161, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+100 of 1727 elapsed 4.04
+200 of 1727 elapsed 6.93
+300 of 1727 elapsed 9.84
+400 of 1727 elapsed 12.76
+500 of 1727 elapsed 15.7
+600 of 1727 elapsed 18.78
+700 of 1727 elapsed 21.84
+800 of 1727 elapsed 24.8
+900 of 1727 elapsed 27.85
+1000 of 1727 elapsed 30.86
+1100 of 1727 elapsed 33.94
+1200 of 1727 elapsed 37.07
+1300 of 1727 elapsed 40.07
+1400 of 1727 elapsed 43.08
+1500 of 1727 elapsed 46.09
+1600 of 1727 elapsed 49.17
+1700 of 1727 elapsed 52.16
+complete 1727 53.13
+ policy  k    model  n     rmse      mae       r2
+  cover  0 material 96 0.185569 0.132490 0.069419
+  cover  1 material 96 0.109094 0.072986 0.678379
+  cover  2 material 96 0.100953 0.064373 0.724586
+  cover  3 material 96 0.084022 0.058902 0.809219
+  cover  5 material 96 0.076425 0.051846 0.842161
+nearest  0 material 96 0.185569 0.132490 0.069419
+nearest  1 material 96 0.094244 0.062262 0.759977
+nearest  2 material 96 0.092233 0.059170 0.770109
+nearest  3 material 96 0.076910 0.048806 0.840149
+nearest  5 material 96 0.074926 0.047588 0.848293
+ random  0 material 96 0.185569 0.132490 0.069419
+ random  1 material 96 0.124740 0.083665 0.579509
+ random  2 material 96 0.107559 0.070343 0.687363
+ random  3 material 96 0.098070 0.063616 0.740094
+ random  5 material 96 0.087371 0.056353 0.793709

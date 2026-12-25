@@ -1,0 +1,48 @@
+Avg util [67.4  0.  47.4  0.   0.  95.4 80.2  0. ] | min free MiB [28670. 19652. 30784. 12134. 10284.  9826. 23918. 32106.] | selected GPU 7
+CUDA_VISIBLE_DEVICES 7 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=9ee40704-644c-a6bd-95c1-22decc1ae714, pci_bus_id=225, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+pilot_00 max MiB 130
+pilot_01 max MiB 130
+pilot_02 max MiB 130
+pilot_03 max MiB 138
+pilot_04 max MiB 138
+pilot_05 max MiB 138
+pilot_06 max MiB 138
+pilot_07 max MiB 138
+pilot_08 max MiB 138
+pilot_09 max MiB 138
+pilot_10 max MiB 138
+pilot_11 max MiB 138
+pilot_12 max MiB 138
+pilot_13 max MiB 138
+pilot_14 max MiB 138
+pilot_15 max MiB 138
+pilot_16 max MiB 138
+pilot_17 max MiB 138
+pilot_18 max MiB 138
+pilot_19 max MiB 138
+pilot_20 max MiB 138
+pilot_21 max MiB 138
+pilot_22 max MiB 138
+pilot_23 max MiB 138
+pilot_24 max MiB 138
+          name     rmse      mae       r2  criterion
+  focus_center 0.087138 0.054755 0.805034   0.080661
+   core_center 0.088219 0.055837 0.800168   0.081742
+     core_pool 0.088703 0.055278 0.797966   0.082018
+    core_iter1 0.089065 0.055965 0.796317   0.082445
+    focus_pool 0.089299 0.055560 0.795242   0.082551
+    core_iter5 0.090536 0.056650 0.789531   0.083759
+   focus_iter1 0.090724 0.056726 0.788655   0.083925
+   focus_iter5 0.091232 0.057118 0.786283   0.084409
+   core_iter24 0.091650 0.057337 0.784320   0.084787
+  focus_iter24 0.092336 0.057853 0.781077   0.085440
+    site_iter1 0.092721 0.058398 0.779251   0.085856
+    site_iter5 0.093381 0.058331 0.776096   0.086371
+ neutral_iter5 0.094913 0.058822 0.768687   0.087695
+   site_iter24 0.095033 0.059177 0.768105   0.087862
+ neutral_iter1 0.095025 0.059424 0.768141   0.087905
+     site_pool 0.095079 0.059912 0.767881   0.088045
+neutral_iter24 0.095911 0.059495 0.763801   0.088627
+   site_center 0.096516 0.061937 0.760809   0.089600
+neutral_center 0.098507 0.062313 0.750840   0.091268
+  neutral_pool 0.101377 0.063298 0.736108   0.093761

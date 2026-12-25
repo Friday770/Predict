@@ -1,0 +1,17 @@
+Avg util [ 0.   0.   0.   0.   0.  39.8 27.2  0. ] | min free MiB [32106. 19652. 32106. 12134. 10284. 21136. 25626. 32106.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+10 1.0
+20 1.3
+30 1.7
+40 2.0
+50 2.4
+60 2.7
+70 3.0
+80 3.4
+90 3.7
+100 4.1
+            name     rmse      mae       r2  criterion
+  prior_fit_0.01 0.079045 0.050592 0.839569   0.073354
+ prior_fit_0.003 0.079144 0.050930 0.839167   0.073501
+prior_fit_0.0005 0.079389 0.051579 0.838168   0.073827
+   prior_fit_0.0 0.079472 0.051796 0.837828   0.073937

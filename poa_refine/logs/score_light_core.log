@@ -1,0 +1,5 @@
+scope  role target   method   N     rmse      mae       r2      bias  within20  within_5cm    worst
+fixed train  light lightmat  78 0.038217 0.020460 0.960235 -0.002497  0.974359    0.884615 0.169879
+fixed  test  light lightmat  20 0.048123 0.029139 0.908029  0.012996  0.900000    0.800000 0.166972
+ full train  light lightmat  98 0.041332 0.021349 0.950320 -0.002323  0.948980    0.897959 0.219142
+  cv3  test  light lightmat 294 0.068219 0.040935 0.866743 -0.004681  0.795918    0.748299 0.348489

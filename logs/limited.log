@@ -1,0 +1,38 @@
+Avg util [ 0.   0.   0.   0.   0.  23.  79.4  0. ] | min free MiB [32106. 19652. 32106. 12134. 10284.  9826. 23918. 32106.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+pilot_00 2.6 s 752 MiB
+pilot_01 2.2 s 752 MiB
+pilot_02 2.2 s 752 MiB
+pilot_03 2.2 s 753 MiB
+pilot_04 2.2 s 753 MiB
+pilot_05 2.2 s 753 MiB
+pilot_06 2.2 s 753 MiB
+pilot_07 2.2 s 753 MiB
+pilot_08 2.2 s 753 MiB
+pilot_09 2.2 s 753 MiB
+pilot_10 2.2 s 753 MiB
+pilot_11 2.2 s 753 MiB
+pilot_12 2.2 s 753 MiB
+pilot_13 2.2 s 753 MiB
+pilot_14 2.2 s 753 MiB
+pilot_15 2.2 s 753 MiB
+pilot_16 2.2 s 753 MiB
+pilot_17 2.2 s 753 MiB
+pilot_18 2.2 s 753 MiB
+pilot_19 2.2 s 753 MiB
+pilot_20 2.2 s 753 MiB
+pilot_21 2.2 s 753 MiB
+pilot_22 2.2 s 753 MiB
+pilot_23 2.2 s 753 MiB
+pilot_24 2.2 s 753 MiB
+       name     rmse      mae       r2  criterion
+ limit90_16 0.094906 0.060156 0.768722   0.087956
+ limit90_48 0.095830 0.060293 0.764198   0.088723
+limited_128 0.096006 0.060191 0.763329   0.088843
+ limited_16 0.095858 0.060811 0.764059   0.088849
+ limited_48 0.096406 0.060696 0.761356   0.089264
+  limited_4 0.096409 0.061085 0.761340   0.089344
+limit90_128 0.096692 0.060330 0.759936   0.089420
+  limit90_4 0.097140 0.061361 0.757709   0.089984
+  limited_1 0.098108 0.061912 0.752855   0.090869
+  limit90_1 0.104385 0.063891 0.720217   0.096286

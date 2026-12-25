@@ -1,0 +1,32 @@
+Avg util [ 0.  76.8 79.6  0.   0.  94.6 64.8 95.2] | min free MiB [32106. 11508. 24176. 12134. 10284.  9832. 23918. 18256.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+Split 0 elapsed 1.45
+Split 20 elapsed 3.36
+Split 40 elapsed 5.29
+Split 60 elapsed 7.02
+Split 80 elapsed 8.54
+Split 100 elapsed 10.81
+Split 120 elapsed 12.24
+Split 140 elapsed 13.77
+   suite       model     rmse      mae        r2
+    near   context_1 0.091867 0.057255  0.768227
+    near  context_32 0.090122 0.055672  0.776948
+    near context_all 0.091359 0.055614  0.770786
+    near context_mix 0.084072 0.052503  0.805891
+    near         xgb 0.084678 0.054422  0.803081
+  prefix   context_1 0.132255 0.100893  0.519639
+  prefix  context_32 0.139957 0.108852  0.462062
+  prefix context_all 0.146030 0.113873  0.414363
+  prefix context_mix 0.129143 0.096312  0.541978
+  prefix         xgb 0.152262 0.112578  0.363314
+  repeat   context_1 0.090762 0.055945  0.773771
+  repeat  context_32 0.089691 0.055097  0.779078
+  repeat context_all 0.090762 0.054521  0.773771
+  repeat context_mix 0.084995 0.052027  0.801604
+  repeat         xgb 0.087112 0.054414  0.791602
+unseen_e   context_1 0.177867 0.133270  0.131176
+unseen_e  context_32 0.185926 0.142937  0.050660
+unseen_e context_all 0.188149 0.146014  0.027824
+unseen_e context_mix 0.187876 0.135428  0.030639
+unseen_e         xgb 0.213620 0.156228 -0.253214
+peak MiB 172

@@ -1,0 +1,15 @@
+20 条预测已保存至 forecast.csv。X50 单位为米。
+已按 batch_id 和 E 计算同批预测。未填写 batch_id 时，文件视为一个批次。
+该精度版整体不保证 Pf、Xb 的单调响应。
+20 行研究对照已保存。各列为典型值点预测，单位 m，无整体单调保证。
+subset    target  N   rmse_m    mae_m       r2   picp80
+   new typical_m 20 0.045276 0.029863 0.910408 0.950000
+   new    mean_m 20 0.061497 0.042589 0.856764      NaN
+   new     x50_m 21 0.060095 0.041240 0.857958 0.904762
+  seen typical_m 78 0.017428 0.012409 0.989808 1.000000
+  seen    mean_m 78 0.074556 0.046910 0.857273      NaN
+  seen     x50_m 89 0.073515 0.047087 0.848363 0.910112
+以 new 为准。seen 表示原输入或树输入在训练中已出现。
+有未见 E、超范围或同 E 例数偏少的工况，请核对 check 列。
+Replayed 12 fitted models in extracted archive
+{'max_error_from_cli_csv': 1.6209256159527285e-14, 'numeric_checks': 1320, 'new_conditions': 20, 'models_replayed': 12, 'experimental_predictions': 7, 'files': 527, 'sha256': '3c76b7310d205ad71b018740c1fb1b719994ebf2cfa1648f6f97a72b87d15785', 'archive': 'blast-x50-v4-predict.zip'}

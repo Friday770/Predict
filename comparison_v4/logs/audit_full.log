@@ -1,0 +1,43 @@
+Available tasks Counter({'point': 10})
+jobs 10 workers 10
+1 / 10 point fresh_04_4 7.6 elapsed 7.6
+2 / 10 point fresh_04_0 7.8 elapsed 7.9
+3 / 10 point fresh_03_4 8.0 elapsed 8.1
+4 / 10 point fresh_04_2 8.3 elapsed 8.3
+5 / 10 point fresh_04_1 8.5 elapsed 8.5
+6 / 10 point fresh_05_1 8.7 elapsed 8.7
+7 / 10 point fresh_04_3 8.7 elapsed 8.8
+8 / 10 point fresh_05_3 8.7 elapsed 8.8
+9 / 10 point fresh_05_2 8.8 elapsed 8.9
+10 / 10 point fresh_05_0 8.8 elapsed 8.9
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/audit.py", line 362, in <module>
+    combine(family)
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/audit.py", line 305, in combine
+    third.same(frames[key][m], result[m])
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/verify.py", line 50, in same
+    np.testing.assert_allclose(a, b, atol=tol, rtol=0, equal_nan=False)
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=3e-12
+
+Mismatched elements: 98 / 98 (100%)
+First 5 mismatches are at indices:
+ [0]: 0.40085408 (ACTUAL), 0.40085408091545105 (DESIRED)
+ [1]: 0.400953 (ACTUAL), 0.4009529948234558 (DESIRED)
+ [2]: 0.42009607 (ACTUAL), 0.4200960695743561 (DESIRED)
+ [3]: 0.39194474 (ACTUAL), 0.3919447362422943 (DESIRED)
+ [4]: 0.43716094 (ACTUAL), 0.4371609389781952 (DESIRED)
+Max absolute difference among violations: 2.70606995e-08
+Max relative difference among violations: 4.94480842e-08
+ ACTUAL: array([0.400854, 0.400953, 0.420096, 0.391945, 0.437161, 0.382716,
+       0.410103, 0.384028, 0.560608, 0.54599 , 0.546092, 0.6763  ,
+       0.69328 , 0.679341, 0.592841, 0.586838, 0.673057, 0.541975,...
+ DESIRED: array([0.400854, 0.400953, 0.420096, 0.391945, 0.437161, 0.382716,
+       0.410103, 0.384028, 0.560608, 0.54599 , 0.546092, 0.6763  ,
+       0.69328 , 0.679341, 0.592841, 0.586838, 0.673057, 0.541975,...

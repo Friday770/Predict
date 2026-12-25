@@ -1,0 +1,22 @@
+train_version              model suite reference     rmse      mae       r2    bias_m  within_5cm
+     observed   one:0.1:-0.1:3.0  five  observed 0.074214 0.046704 0.848744 -0.003573    0.718367
+     observed  one:0.02:-0.1:3.0  five  observed 0.074225 0.046850 0.848701 -0.003577    0.719388
+   slope_lite energy:0.1:0.0:3.0  five  observed 0.074235 0.046581 0.848657 -0.003566    0.726020
+   slope_lite  one:0.02:-0.1:3.0  five  observed 0.074238 0.046501 0.848644 -0.003374    0.725000
+     observed    one:0.1:0.0:3.0  five  observed 0.074321 0.046594 0.848308 -0.003575    0.721429
+     observed energy:0.5:0.0:3.0  five  observed 0.074329 0.046636 0.848274 -0.003917    0.718878
+   slope_lite   one:0.1:-0.1:3.0  five  observed 0.074336 0.046447 0.848245 -0.003328    0.722959
+   slope_lite   one:0.1:-0.1:1.0  five  observed 0.074351 0.047199 0.848186 -0.002617    0.705102
+     observed energy:0.1:0.0:3.0  five  observed 0.074360 0.046924 0.848149 -0.003835    0.725000
+     observed   one:0.1:-0.1:1.0  five  observed 0.074388 0.047450 0.848034 -0.003014    0.706122
+     observed   one:0.02:0.0:3.0  five  observed 0.074395 0.046627 0.848007 -0.003594    0.722959
+   slope_lite   one:0.02:0.0:3.0  five  observed 0.074403 0.046283 0.847973 -0.003390    0.729592
+train_version model  suite reference     rmse      mae       r2    bias_m  within_5cm
+     observed fixed   five  observed 0.075799 0.047680 0.842216 -0.002782    0.714286
+   slope_lite fixed   five  observed 0.075486 0.047182 0.843514 -0.002773    0.721939
+     observed fixed   near  observed 0.074901 0.048072 0.845931 -0.004090    0.722449
+   slope_lite fixed   near  observed 0.074605 0.047468 0.847145 -0.003729    0.728571
+     observed fixed replay  observed 0.056093 0.035556 0.880832  0.013539    0.850000
+   slope_lite fixed replay  observed 0.054056 0.033931 0.889330  0.014398    0.800000
+     observed fixed    ten  observed 0.075104 0.046924 0.845093 -0.003107    0.718367
+   slope_lite fixed    ten  observed 0.074733 0.046492 0.846622 -0.002917    0.727551

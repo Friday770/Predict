@@ -1,0 +1,64 @@
+Avg util [ 0.   0.   0.   0.   0.  95.8  1.2  0. ] | min free MiB [32106. 19652. 32106. 12134. 10284.  9826. 25626. 32106.] | selected GPU 2
+CUDA_VISIBLE_DEVICES 2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=e411a564-4f57-eb4b-dc89-a34d8c615667, pci_bus_id=65, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+nested_00 net sec 4.41 MiB 668
+nested_01 net sec 4.55 MiB 668
+nested_02 net sec 4.52 MiB 668
+nested_03 net sec 4.35 MiB 671
+nested_04 net sec 4.12 MiB 671
+nested_05 net sec 4.72 MiB 671
+nested_06 net sec 4.76 MiB 671
+nested_07 net sec 4.35 MiB 671
+nested_08 net sec 3.93 MiB 671
+nested_09 net sec 4.46 MiB 671
+nested_10 net sec 4.5 MiB 671
+nested_11 net sec 4.46 MiB 671
+nested_12 net sec 4.38 MiB 671
+nested_13 net sec 3.86 MiB 671
+nested_14 net sec 4.09 MiB 671
+nested_15 net sec 4.56 MiB 671
+nested_16 net sec 4.54 MiB 671
+nested_17 net sec 3.94 MiB 671
+nested_18 net sec 4.14 MiB 671
+nested_19 net sec 4.51 MiB 671
+nested_20 net sec 4.59 MiB 671
+nested_21 net sec 4.44 MiB 671
+nested_22 net sec 4.4 MiB 671
+nested_23 net sec 4.26 MiB 671
+nested_24 net sec 4.69 MiB 671
+ name     rmse      mae       r2  criterion
+net_6 0.091111 0.056173 0.772026   0.084124
+net_3 0.091577 0.056992 0.769690   0.084660
+net_1 0.092423 0.057432 0.765415   0.085425
+CUDA_VISIBLE_DEVICES 2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=e411a564-4f57-eb4b-dc89-a34d8c615667, pci_bus_id=65, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+nested_00 pso sec 0.93 MiB 251
+nested_01 pso sec 0.15 MiB 251
+nested_02 pso sec 0.15 MiB 251
+nested_03 pso sec 0.15 MiB 255
+nested_04 pso sec 0.15 MiB 255
+nested_05 pso sec 0.15 MiB 255
+nested_06 pso sec 0.15 MiB 255
+nested_07 pso sec 0.15 MiB 255
+nested_08 pso sec 0.15 MiB 255
+nested_09 pso sec 0.15 MiB 255
+nested_10 pso sec 0.15 MiB 255
+nested_11 pso sec 0.15 MiB 255
+nested_12 pso sec 0.15 MiB 255
+nested_13 pso sec 0.15 MiB 255
+nested_14 pso sec 0.15 MiB 255
+nested_15 pso sec 0.15 MiB 255
+nested_16 pso sec 0.15 MiB 255
+nested_17 pso sec 0.15 MiB 255
+nested_18 pso sec 0.15 MiB 255
+nested_19 pso sec 0.15 MiB 255
+nested_20 pso sec 0.15 MiB 255
+nested_21 pso sec 0.15 MiB 255
+nested_22 pso sec 0.15 MiB 255
+nested_23 pso sec 0.15 MiB 255
+nested_24 pso sec 0.15 MiB 255
+         name     rmse      mae       r2  criterion
+     dist_pso 0.087102 0.053862 0.791648   0.080454
+  dist_random 0.087090 0.054420 0.791707   0.080556
+  dist_hybrid 0.087906 0.054555 0.787784   0.081236
+dist_random_1 0.087842 0.055304 0.788091   0.081335
+   dist_pso_1 0.090424 0.056796 0.775455   0.083698
+dist_hybrid_1 0.091268 0.057213 0.771240   0.084457

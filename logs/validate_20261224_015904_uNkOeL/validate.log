@@ -1,0 +1,15 @@
+已验证 6 条实测。新工况 3 组，重复工况 2 组。
+scope      unit version    model  n     rmse      mae        r2    bias_m  within_5cm
+  new condition   final    local  3 0.063932 0.060862 -1.328219 -0.060862    0.333333
+  new condition   final      xgb  3 0.085953 0.075217 -3.208349 -0.075217    0.333333
+  new condition   final     grid  3 0.086616 0.075726 -3.273510 -0.075726    0.333333
+  new condition   final    equal  3 0.069918 0.064853 -1.784616 -0.064853    0.333333
+  new condition   final  stacked  3 0.067693 0.063339 -1.610198 -0.063339    0.333333
+  new condition   final monotone  3 0.067560 0.061682 -1.599945 -0.061682    0.333333
+  new condition   final   smooth  3 0.087705 0.076911 -3.381640 -0.076911    0.333333
+  new condition    site    local  3 0.062584 0.059818 -1.231030 -0.059818    0.333333
+  new condition    site      xgb  3 0.086252 0.075495 -3.237623 -0.075495    0.333333
+  new condition    site    equal  3 0.069342 0.064452 -1.738893 -0.064452    0.333333
+  new condition    site monotone  3 0.066947 0.061254 -1.552957 -0.061254    0.333333
+  new condition    site   smooth  3 0.087749 0.076943 -3.385985 -0.076943    0.333333
+结果目录 .cache/site-test-zVtMco/site-comparison

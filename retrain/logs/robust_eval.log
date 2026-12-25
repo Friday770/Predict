@@ -1,0 +1,24 @@
+suite reference         model    n     rmse      mae       r2    bias_m  within_5cm
+ five  observed         point 1960 0.073959 0.046520 0.849782 -0.003752    0.727551
+ five  observed         ridge 1960 0.074096 0.046769 0.849226 -0.003821    0.728061
+ five  observed         huber 1960 0.073958 0.046537 0.849785 -0.004269    0.726531
+ five  observed           sen 1960 0.080484 0.050172 0.822106 -0.001827    0.704082
+ five  observed    robust_avg 1960 0.075563 0.047544 0.843195 -0.003306    0.716837
+ five  observed   robust_lite 1960 0.075224 0.047330 0.844600 -0.003293    0.717857
+ five  observed    robust_raw 1960 0.075933 0.047784 0.841657 -0.003319    0.714796
+ five  observed robust_strong 1960 0.076808 0.048841 0.837986 -0.002501    0.699490
+ five  observed   robust_weak 1960 0.075300 0.047151 0.844286 -0.003654    0.721939
+ five  observed   robust_half 1960 0.074667 0.046982 0.846893 -0.003529    0.720408
+  ten  observed         point 1960 0.072983 0.045669 0.853718 -0.003619    0.729592
+  ten  observed         ridge 1960 0.073074 0.045918 0.853355 -0.003693    0.736224
+  ten  observed         huber 1960 0.072547 0.045393 0.855463 -0.004335    0.738776
+  ten  observed           sen 1960 0.080577 0.049870 0.821693 -0.001506    0.710714
+  ten  observed    robust_avg 1960 0.074700 0.046722 0.846756 -0.003178    0.734184
+  ten  observed   robust_lite 1960 0.074279 0.046482 0.848478 -0.003165    0.728061
+  ten  observed    robust_raw 1960 0.075154 0.046978 0.844888 -0.003191    0.731122
+  ten  observed robust_strong 1960 0.076041 0.047821 0.841205 -0.002326    0.718878
+  ten  observed   robust_weak 1960 0.074334 0.046406 0.848253 -0.003602    0.725510
+  ten  observed   robust_half 1960 0.073738 0.046128 0.850680 -0.003399    0.728061
+suite reference      model   n     rmse      mae        r2    bias_m  within_5cm
+ five     large      point 100 0.202556 0.163346 -4.908539 -0.154011        0.34
+ five     large robust_avg 100 0.200732 0.159821 -4.802595 -0.156808        0.34

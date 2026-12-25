@@ -1,0 +1,46 @@
+50 / 506
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_refine/fit_moderate.py", line 85, in fit
+    result = build(arrays(a), x[b], f, b)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_refine/fit_moderate.py", line 58, in build
+    raw = initial(arr, q, material.tree.to_numpy(), pre)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_refine/moderate.py", line 75, in initial
+    raise ValueError("初值不在有效范围内")
+ValueError: 初值不在有效范围内
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_refine/fit_moderate.py", line 241, in <module>
+    run(p.parse_args().workers)
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_refine/fit_moderate.py", line 159, in run
+    for i, (rows, frame, inside) in enumerate(pool.map(fit, tasks()), 1):
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: 初值不在有效范围内

@@ -1,0 +1,60 @@
+  scope  role  target    N     rmse      mae       r2
+  fixed  test typical   20 0.025078 0.019144 0.972514
+  fixed train typical   78 0.017508 0.012083 0.989714
+    cv3  test typical  294 0.053282 0.035024 0.908139
+   cv20  test typical 1960 0.050715 0.033429 0.914257
+fresh20  test typical 1960 0.053949 0.035963 0.905159
+  all40  test typical 3920 0.052357 0.034696 0.909657
+  fixed  test    mean   20 0.054128 0.039972 0.889034
+  fixed train    mean   78 0.077116 0.046797 0.847301
+    cv3  test    mean  294 0.080686 0.052015 0.821212
+   cv20  test    mean 1960 0.081834 0.052989 0.816088
+fresh20  test    mean 1960 0.082090 0.053852 0.814938
+  all40  test    mean 3920 0.081962 0.053421 0.815513
+  fixed  test   event   21 0.053081 0.039210 0.889179
+  fixed train   event   89 0.075573 0.046953 0.839752
+    cv3  test   event  330 0.078807 0.051497 0.815681
+   cv20  test   event 2200 0.080222 0.052460 0.808999
+fresh20  test   event 2200 0.080514 0.053284 0.807608
+  all40  test   event 4400 0.080368 0.052872 0.808303
+               method     rmse      mae       r2
+joint_v2_material_raw 0.051704 0.033771 0.911894
+                equal 0.051784 0.034026 0.911622
+                stack 0.052074 0.034133 0.910629
+       original_batch 0.052334 0.034651 0.909734
+      same_tree_batch 0.052336 0.034786 0.909728
+          poa_diverse 0.052357 0.034696 0.909657
+              no_tree 0.052380 0.034853 0.909577
+            tree_free 0.052407 0.034734 0.909485
+    joint_local_batch 0.052414 0.034902 0.909458
+          no_tree_cap 0.052415 0.034754 0.909456
+ target          method    N      wis     crps   picp80   mpiw80   picp95
+typical     poa_diverse 3920 0.015193 0.026035 0.847704 0.128448 0.949235
+typical   no_correction 3920 0.022725 0.029073 0.332143 0.032112 0.505102
+typical       no_shrink 3920 0.015552 0.026429 0.816837 0.127706 0.932653
+typical        no_scale 3920 0.015772 0.026355 0.868622 0.136113 0.956122
+typical no_augmentation 3920 0.015052 0.025846 0.835969 0.121717 0.937500
+typical  original_batch 3920 0.015194 0.026021 0.852296 0.128092 0.948469
+typical          direct 3920 0.025759 0.035766 0.516582 0.103885 0.776531
+typical      direct_cal 3920 0.025840 0.036103 0.592602 0.131162 0.837500
+typical              rq 3920 0.017729 0.029714 0.845663 0.140835 0.948469
+  event     poa_diverse 4400 0.023153 0.038307 0.833409 0.170855 0.939091
+  event   no_correction 4400 0.023909 0.038538 0.681818 0.116392 0.880909
+  event       no_shrink 4400 0.023813 0.038709 0.761818 0.166129 0.915000
+  event        no_scale 4400 0.024036 0.038997 0.846136 0.177846 0.939545
+  event no_augmentation 4400 0.023133 0.038298 0.831364 0.169885 0.937045
+  event  original_batch 4400 0.023184 0.038304 0.831364 0.170890 0.937500
+  event          direct 4400 0.030378 0.045617 0.631818 0.147808 0.871818
+  event      direct_cal 4400 0.030529 0.045706 0.656818 0.156377 0.880227
+  event              rq 4400 0.025047 0.040494 0.821591 0.173816 0.930227
+Verified point rows 882
+Verified interval rows 108 and 76752 case-level scores
+GPU avg utilization [19.4  0.   0.   0.   0.   0.   0.   0. ] | minimum free MiB [20180. 19652. 32106. 12134. 10284. 32106. 32106. 32106.] | selected 5
+Paired resampling cuda 5
+group 98
+source 10
+e_gpa 9
+scope   unit  clusters  target      method               control metric  draws     delta      p025    median      p975
+all40 source        10 typical poa_diverse        original_batch   rmse  50000  0.000022  0.000002  0.000022  0.000055
+all40 source        10 typical poa_diverse                   poa   rmse  50000 -0.007647 -0.012844 -0.007538 -0.003175
+all40 source        10 typical poa_diverse joint_v2_material_raw   rmse  50000  0.000652 -0.002260  0.000718  0.003505

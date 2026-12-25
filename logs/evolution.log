@@ -1,0 +1,27 @@
+Avg util [ 0.  55.2 71.2  0.   0.  99.  56.4 66.8] | min free MiB [32106. 16218. 28670. 12134. 10284.  9782. 23854. 24176.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+/data2/student/zhachentao2024/Friday/Predict/src/evolution.py:45: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return torch.as_tensor(a, device=device, dtype=torch.float32)
+split 0 generations 24 elapsed 1.22 s
+split 15 generations 21 elapsed 1.89 s
+split 30 generations 17 elapsed 2.82 s
+split 45 generations 27 elapsed 3.66 s
+split 60 generations 20 elapsed 4.39 s
+split 75 generations 22 elapsed 5.17 s
+split 90 generations 20 elapsed 5.88 s
+split 105 generations 17 elapsed 6.7 s
+split 120 generations 19 elapsed 7.66 s
+ suite   model     rmse      mae       r2
+  near   equal 0.076687 0.048952 0.838494
+  near  damped 0.076749 0.048814 0.838236
+  near genetic 0.082478 0.051532 0.813182
+  near average 0.078983 0.049830 0.828679
+prefix   equal 0.123005 0.091305 0.584483
+prefix  damped 0.123878 0.091584 0.578563
+prefix genetic 0.122723 0.090360 0.586390
+prefix average 0.122920 0.090701 0.585057
+repeat   equal 0.076860 0.047751 0.837767
+repeat  damped 0.076938 0.047708 0.837435
+repeat genetic 0.081357 0.049238 0.818225
+repeat average 0.078460 0.048196 0.830940
+peak MiB 251

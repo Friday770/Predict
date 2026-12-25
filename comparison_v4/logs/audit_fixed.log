@@ -1,0 +1,77 @@
+Available tasks Counter({'point': 1, 'interval': 1})
+jobs 2 workers 2
+ERROR ('point', 'fixed')
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/audit.py", line 165, in job
+    result=(points if kind=="point" else intervals)(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/audit.py", line 61, in points
+    err=verify_control(m,row["params"],t,mapping,path,pred) if m in COMPARE else None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/audit.py", line 44, in verify_control
+    third.same(pred,ref,tol)
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/verify.py", line 50, in same
+    np.testing.assert_allclose(a, b, atol=tol, rtol=0, equal_nan=False)
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1780, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 988, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=2e-12
+
+Mismatched elements: 8 / 98 (8.16%)
+First 5 mismatches are at indices:
+ [0]: 0.3918761126788071 (ACTUAL), 0.39907017784839355 (DESIRED)
+ [1]: 0.4010974617924143 (ACTUAL), 0.4009144476711149 (DESIRED)
+ [2]: 0.39037721054147556 (ACTUAL), 0.39049471151713555 (DESIRED)
+ [3]: 0.42259014459573513 (ACTUAL), 0.4225020188639901 (DESIRED)
+ [4]: 0.4084424029448841 (ACTUAL), 0.40835427721313905 (DESIRED)
+Max absolute difference among violations: 0.00719407
+Max relative difference among violations: 0.01802707
+ ACTUAL: array([0.391876, 0.401097, 0.390377, 0.42259 , 0.408442, 0.397437,
+       0.408442, 0.397722, 0.55975 , 0.564633, 0.570306, 0.666921,
+       0.659003, 0.602402, 0.598863, 0.60073 , 0.657434, 0.592915,...
+ DESIRED: array([0.39907 , 0.400914, 0.390495, 0.422502, 0.408354, 0.397555,
+       0.408354, 0.397935, 0.55975 , 0.564633, 0.570306, 0.666921,
+       0.659003, 0.602402, 0.598863, 0.60073 , 0.657434, 0.592915,...
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data2/student/zhachentao2024/Friday/Predict/comparison_v4/audit.py", line 203, in <module>
+    if pairs:point.run(pairs,job,args.workers)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/point.py", line 183, in run
+    *f.result(),
+     ^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+AssertionError: 
+Not equal to tolerance rtol=0, atol=2e-12
+
+Mismatched elements: 8 / 98 (8.16%)
+First 5 mismatches are at indices:
+ [0]: 0.3918761126788071 (ACTUAL), 0.39907017784839355 (DESIRED)
+ [1]: 0.4010974617924143 (ACTUAL), 0.4009144476711149 (DESIRED)
+ [2]: 0.39037721054147556 (ACTUAL), 0.39049471151713555 (DESIRED)
+ [3]: 0.42259014459573513 (ACTUAL), 0.4225020188639901 (DESIRED)
+ [4]: 0.4084424029448841 (ACTUAL), 0.40835427721313905 (DESIRED)
+Max absolute difference among violations: 0.00719407
+Max relative difference among violations: 0.01802707
+ ACTUAL: array([0.391876, 0.401097, 0.390377, 0.42259 , 0.408442, 0.397437,
+       0.408442, 0.397722, 0.55975 , 0.564633, 0.570306, 0.666921,
+       0.659003, 0.602402, 0.598863, 0.60073 , 0.657434, 0.592915,...
+ DESIRED: array([0.39907 , 0.400914, 0.390495, 0.422502, 0.408354, 0.397555,
+       0.408354, 0.397935, 0.55975 , 0.564633, 0.570306, 0.666921,
+       0.659003, 0.602402, 0.598863, 0.60073 , 0.657434, 0.592915,...

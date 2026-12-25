@@ -1,0 +1,15 @@
+ suite reference          model    n     rmse      mae       r2    bias_m  within_5cm  sse_reduction_vs_mean_e
+  five  observed         mean_e 1960 0.092163 0.062101 0.766732  0.000428    0.585204                 0.000000
+  five  observed      point_raw 1960 0.073969 0.046751 0.849742 -0.003973    0.726531                 0.355859
+  five  observed          point 1960 0.073959 0.046520 0.849782 -0.003752    0.727551                 0.356029
+  five  observed point_adjusted 1960 0.073977 0.046458 0.849708 -0.003678    0.728061                 0.355713
+  five  observed        con_raw 1960 0.074902 0.047423 0.845925 -0.003446    0.724490                 0.339494
+  five  observed      consensus 1960 0.079185 0.051417 0.827801 -0.006093    0.658673                 0.261799
+  five  observed   con_adjusted 1960 0.082570 0.053641 0.812767 -0.007227    0.634694                 0.197351
+random consensus         mean_e 1960 0.053378 0.038449 0.901145  0.005973    0.714796                 0.000000
+random consensus      point_raw 1960 0.055741 0.038341 0.892200  0.001040    0.736735                -0.090493
+random consensus          point 1960 0.055163 0.038036 0.894422  0.001229    0.736735                -0.068013
+random consensus point_adjusted 1960 0.054994 0.037962 0.895067  0.001292    0.735714                -0.061489
+random consensus        con_raw 1960 0.050991 0.035081 0.909787  0.001649    0.761735                 0.087416
+random consensus      consensus 1960 0.046119 0.032628 0.926204 -0.001042    0.783163                 0.253493
+random consensus   con_adjusted 1960 0.046919 0.033458 0.923621 -0.002195    0.771429                 0.227361

@@ -1,0 +1,14 @@
+20 条预测已保存至 predictions.csv。X50 单位为米。
+已按 batch_id 和 E 计算同批预测。未填写 batch_id 时，文件视为一个批次。
+该精度版整体不保证 Pf、Xb 的单调响应。
+subset    target  N   rmse_m    mae_m       r2   picp80
+   new typical_m 20 0.025033 0.019088 0.972613 0.950000
+   new    mean_m 20 0.054113 0.039951 0.889096      NaN
+   new     x50_m 21 0.053066 0.039188 0.889243 0.904762
+  seen typical_m 78 0.017544 0.012098 0.989672 1.000000
+  seen    mean_m 78 0.077143 0.046804 0.847195      NaN
+  seen     x50_m 89 0.075599 0.046956 0.839642 0.910112
+以 new 为准。seen 表示原输入或树输入在训练中已出现。
+有未见 E、超范围或同 E 例数偏少的工况，请核对 check 列。
+20 行研究对照已保存。各列为典型值点预测，单位 m，无整体单调保证。
+all predictions ready in clean extraction

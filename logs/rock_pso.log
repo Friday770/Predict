@@ -1,0 +1,26 @@
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+78 80 tasks 1.24 seconds
+79 59 tasks 1.53 seconds
+77 5 tasks 1.55 seconds
+80 3 tasks 1.56 seconds
+76 2 tasks 1.58 seconds
+82 1 tasks 1.59 seconds
+73 2 tasks 1.61 seconds
+88 3 tasks 1.62 seconds
+90 2 tasks 1.64 seconds
+89 4 tasks 1.66 seconds
+91 3 tasks 1.67 seconds
+87 2 tasks 1.69 seconds
+96 2 tasks 1.7 seconds
+97 98 tasks 2.29 seconds
+81 1 tasks 2.31 seconds
+98 1 tasks 2.32 seconds
+     unit  suite         model    n     rmse      mae       r2
+condition repeat      hps_both 1960 0.074259 0.046858 0.848559
+condition repeat          rock 1960 0.074482 0.046836 0.847648
+condition repeat    hps_kernel 1960 0.075166 0.046218 0.844839
+condition repeat     hps_equal 1960 0.075996 0.047218 0.841392
+condition repeat    shrink_pso 1960 0.076856 0.048048 0.837782
+condition repeat         equal 1960 0.076860 0.047751 0.837767
+condition repeat           pso 1960 0.078845 0.049151 0.829276
+condition repeat nested_choice 1960 0.079794 0.049523 0.825144

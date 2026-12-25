@@ -1,0 +1,21 @@
+Avg util [ 0.   0.  93.4  0.   0.  97.  22.2 10.6] | min free MiB [32106. 19652. 30392. 12134. 10284.  9826. 25626. 31152.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+nested 25 elapsed 2.2 s
+nested {'predicted_m': {'rmse': 0.08192805967711762, 'mae': 0.048649703830306305, 'r2': 0.8156654422348513}, 'paper_m': {'rmse': 0.08683834137783553, 'mae': 0.05439542983715631, 'r2': 0.792907456560951}, 'fixed_m': {'rmse': 0.08199274268853339, 'mae': 0.04868919224516427, 'r2': 0.8153742594303667}, 'no_prior_m': {'rmse': 0.08385129892483358, 'mae': 0.049935177712005736, 'r2': 0.8069094535726744}, 'no_trend_m': {'rmse': 0.07847626938281539, 'mae': 0.04822513891903495, 'r2': 0.8308709844301577}, 'freq0_m': {'rmse': 0.08209622079054486, 'mae': 0.04889140032968699, 'r2': 0.8149079553149354}, 'freq1_m': {'rmse': 0.08193787454315316, 'mae': 0.04864335929131923, 'r2': 0.8156212735490981}, 'median_m': {'rmse': 0.08192731418731489, 'mae': 0.04864410108529782, 'r2': 0.8156687968586135}}
+prefix {'predicted_m': {'rmse': 0.13018846871015416, 'mae': 0.09865850510013814, 'r2': 0.5345356112525746}, 'paper_m': {'rmse': 0.15226215682177827, 'mae': 0.11257802453272198, 'r2': 0.36331388738280357}}
+near 25 elapsed 1.6 s
+near {'predicted_m': {'rmse': 0.08061954627653922, 'mae': 0.04988861372573815, 'r2': 0.8215066166531527}, 'paper_m': {'rmse': 0.08467842250110337, 'mae': 0.054422297155180446, 'r2': 0.8030813090478818}}
+loo 25 elapsed 2.0 s
+loo 50 elapsed 4.1 s
+loo 75 elapsed 6.1 s
+loo {'predicted_m': {'rmse': 0.07737946784407798, 'mae': 0.045723470286270496, 'r2': 0.8355655160358206}, 'paper_m': {'rmse': 0.08277166509903987, 'mae': 0.05099921471610361, 'r2': 0.8118497471889292}}
+resampling 25 elapsed 1.6 s
+resampling 50 elapsed 3.2 s
+resampling 75 elapsed 4.8 s
+resampling 100 elapsed 6.4 s
+resampling 125 elapsed 8.0 s
+resampling 150 elapsed 9.7 s
+resampling 175 elapsed 11.2 s
+resampling 200 elapsed 12.8 s
+resampling {'rmse': {'mean': np.float64(0.07169443672197662), 'sd': np.float64(0.02375151507922416), 'p10': np.float64(0.04100211456277663), 'median': np.float64(0.06737760292896597), 'p90': np.float64(0.10449187915595433)}, 'mae': {'mean': np.float64(0.0442468086543362), 'sd': np.float64(0.011825110634878028), 'p10': np.float64(0.029521657862298333), 'median': np.float64(0.04199690155447531), 'p90': np.float64(0.060117134897399886)}, 'r2': {'mean': np.float64(0.8102814820223176), 'sd': np.float64(0.11530393306472085), 'p10': np.float64(0.6309870608463509), 'median': np.float64(0.8434084302179012), 'p90': np.float64(0.9313970507599302)}, 'paper_rmse': {'mean': np.float64(0.07554314924077157), 'sd': np.float64(0.02596650423858605), 'p10': np.float64(0.04403507871806942), 'median': np.float64(0.07082240367949971), 'p90': np.float64(0.11471067514942608)}, 'paper_mae': {'mean': np.float64(0.049143868783399804), 'sd': np.float64(0.01394690227344885), 'p10': np.float64(0.032836274051666246), 'median': np.float64(0.04620227275788783), 'p90': np.float64(0.0686669709995389)}, 'paper_r2': {'mean': np.float64(0.7893980649239878), 'sd': np.float64(0.13540015178667456), 'p10': np.float64(0.6143673138080326), 'median': np.float64(0.8196807574228251), 'p90': np.float64(0.9214490601406858)}}
+peak MiB 290

@@ -1,0 +1,28 @@
+GPU avg utilization [ 9.2  0.   0.   0.   0.  20.8  0.  78.6] | minimum free MiB [30978. 19652. 25418. 12132. 10284. 29172. 32103. 25474.] | selected 6
+/data2/student/zhachentao2024/Friday/Predict/poa_typical/resampling.py:51: DtypeWarning: Columns (34: sample_id) have mixed types. Specify dtype option on import or set low_memory=False.
+  q=pd.read_csv(PRED/'interval_scores.csv.gz')
+{'device': 'cuda', 'gpu': '6', 'name': 'NVIDIA GeForce RTX 5090', 'trials': 50000, 'init_seed': 814173, 'rows': 549, 'max_mib': 53.4287109375}
+   scope  target           first     second cluster  groups metric  observed       low    median      high  n_valid
+   point typical             poa         v2  source      10   rmse  0.004521  0.000641  0.004434  0.008241    50000
+   point typical             poa      mixed  source      10   rmse -0.001288 -0.003191 -0.001255 -0.000188    50000
+   point typical             poa resp_mixed  source      10   rmse -0.001476 -0.003372 -0.001448 -0.000322    50000
+   point typical             poa    default  source      10   rmse -0.002732 -0.006689 -0.002908  0.001120    50000
+   point typical             poa         rf  source      10   rmse -0.001557 -0.006179 -0.001627  0.003105    50000
+   point typical             poa        cat  source      10   rmse -0.001367 -0.003621 -0.001398  0.000803    50000
+   point typical             poa        lgb  source      10   rmse -0.004416 -0.008607 -0.004385 -0.002221    50000
+   point typical             poa        svr  source      10   rmse -0.021901 -0.037274 -0.021623 -0.009276    50000
+   point typical             poa         bp  source      10   rmse -0.023054 -0.036558 -0.022632 -0.008924    50000
+   point typical             poa       free  source      10   rmse  0.000182 -0.001004  0.000147  0.001015    50000
+   point typical             poa      seven  source      10   rmse -0.002911 -0.005444 -0.002864 -0.000779    50000
+   point typical             poa       nobd  source      10   rmse -0.003155 -0.005840 -0.003106 -0.000685    50000
+   point typical             poa    diverse  source      10   rmse  0.000185 -0.000119  0.000185  0.000764    50000
+   point typical             poa      paper  source      10   rmse -0.000083 -0.001574 -0.000120  0.001570    50000
+   point typical             poa      means  source      10   rmse -0.010328 -0.017079 -0.010336 -0.004083    50000
+   point typical             poa       dual  source      10   rmse -0.000649 -0.002210 -0.000628  0.000695    50000
+   point typical             poa     mean_e  source      10   rmse -0.005223 -0.008421 -0.005252 -0.001303    50000
+   point typical             poa  typical_e  source      10   rmse -0.002959 -0.006411 -0.002907  0.000380    50000
+interval typical          direct         rq  source      10    wis  0.009985  0.004181  0.009999  0.018052    50000
+interval typical        no_scale         rq  source      10    wis  0.000466 -0.000313  0.000458  0.000988    50000
+interval typical no_augmentation         rq  source      10    wis -0.000073 -0.001054 -0.000096  0.001354    50000
+interval typical       no_shrink         rq  source      10    wis  0.000837  0.000380  0.000829  0.001482    50000
+interval typical   no_correction         rq  source      10    wis  0.007865  0.002363  0.008053  0.015061    50000

@@ -1,0 +1,18 @@
+1 of 527 0.2
+81 of 527 0.4
+161 of 527 0.8
+241 of 527 0.9
+321 of 527 1.1
+401 of 527 1.3
+481 of 527 1.4
+     unit  suite         model    n     rmse      mae       r2
+condition repeat     free_grid 1960 0.074202 0.046849 0.848791
+condition repeat       rho_log 1960 0.074245 0.046847 0.848618
+condition repeat      material 1960 0.074250 0.046850 0.848598
+condition repeat     fixed_log 1960 0.074259 0.046858 0.848559
+condition repeat    continuous 1960 0.074283 0.046947 0.848464
+condition repeat fixed_average 1960 0.074643 0.047186 0.846989
+condition repeat  fixed_linear 1960 0.075227 0.047694 0.844586
+condition repeat         equal 1960 0.076860 0.047751 0.837767
+condition repeat         local 1960 0.078893 0.047050 0.829071
+condition repeat           xgb 1960 0.087112 0.054414 0.791602

@@ -1,0 +1,10 @@
+Avg util [ 0.  80.8 81.   0.   0.  95.2 58.6 95.8] | min free MiB [32106. 11508. 24176. 12134. 10284.  9850. 23980. 22852.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+ outer  inner    rmse     mae       r2
+ e_gpa random 0.20630 0.14738 -0.16877
+ e_gpa  e_gpa 0.24298 0.20528 -0.62139
+ e_gpa source 0.22490 0.18562 -0.38900
+source random 0.17977 0.13059  0.11253
+source  e_gpa 0.23356 0.19384 -0.49805
+source source 0.21468 0.17417 -0.26567
+peak MiB 373

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_refine/interval.py", line 213, in <module>
+    
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_refine/interval.py", line 190, in main
+    a = parser.parse_args()
+  File "/data2/student/zhachentao2024/Friday/Predict/retrain/base.py", line 133, in write
+    tmp.replace(path)
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/pathlib.py", line 1376, in replace
+    os.replace(self, target)
+FileNotFoundError: [Errno 2] No such file or directory: '/data2/student/zhachentao2024/Friday/Predict/poa_refine/results/interval/space.json.tmp' -> '/data2/student/zhachentao2024/Friday/Predict/poa_refine/results/interval/space.json'

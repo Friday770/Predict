@@ -1,0 +1,42 @@
+     model  batch  repeats  iterations  median_ms   p90_ms  median_us_per_row
+     local      1        9         100     0.1043   0.1054           104.3470
+     local     98        9          10     3.5370   3.5542            36.0919
+       xgb      1        9         100     0.1027   0.1048           102.7490
+       xgb     98        9          10     0.2747   0.2786             2.8034
+      grid      1        9         100     0.1049   0.1089           104.8647
+      grid     98        9          10     0.3459   0.3512             3.5293
+     equal      1        9         100     0.2238   0.2249           223.7670
+     equal     98        9          10     0.6573   0.6620             6.7074
+   stacked      1        9         100     0.3127   0.3139           312.7189
+   stacked     98        9          10     8.0184   8.0621            81.8201
+  monotone      1        9          10     1.9077   1.9243          1907.6972
+  monotone     98        9           1   113.6221 113.9506          1159.4093
+    smooth      1        9         100     0.2843   0.2873           284.3254
+    smooth     98        9          10     0.7270   0.7316             7.4179
+  material      1        9         100     0.2805   0.2820           280.4859
+  material     98        9          10     0.6834   0.6880             6.9730
+ free_grid      1        9         100     0.2792   0.2800           279.2100
+ free_grid     98        9          10     0.6835   0.6877             6.9742
+continuous      1        9         100     0.4003   0.4085           400.2958
+continuous     98        9          10     1.1219   1.1262            11.4479
+     model feature  grid_points  curves  reversals_gt_5mm  max_reverse_m
+     local      pf           65      98                37       0.330206
+       xgb      pf           65      98                 0       0.000000
+      grid      pf           65      98                 0       0.000000
+     equal      pf           65      98                25       0.124456
+   stacked      pf           65      98                30       0.158677
+  monotone      pf           65      98                 0       0.000000
+    smooth      pf           65      98                25       0.124456
+  material      pf           65      98                30       0.286302
+ free_grid      pf           65      98                30       0.286305
+continuous      pf           65      98                30       0.286302
+     local     x_b           65      98                72       0.268043
+       xgb     x_b           65      98                 0       0.000000
+      grid     x_b           65      98                 0       0.000000
+     equal     x_b           65      98                71       0.133748
+   stacked     x_b           65      98                71       0.161294
+  monotone     x_b           65      98                 0       0.000000
+    smooth     x_b           65      98                71       0.133748
+  material     x_b           65      98                71       0.131859
+ free_grid     x_b           65      98                71       0.132820
+continuous     x_b           65      98                89       0.207615

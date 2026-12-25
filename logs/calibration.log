@@ -1,0 +1,37 @@
+Avg util [56.  86.  85.   0.   0.  87.4 69.8 95.6] | min free MiB [30780. 11508. 24176. 12134. 10284.  9858. 25626. 14523.] | selected GPU 3
+CUDA_VISIBLE_DEVICES 3 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=90086198-92c6-d0cb-60ca-2ef728e2e5f1, pci_bus_id=97, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+E 9.57 observations 1510 elapsed 18.3
+E 10.0 observations 427 elapsed 31.1
+E 13.25 observations 2 elapsed 31.2
+E 15.0 observations 1089 elapsed 47.1
+E 16.9 observations 15025 elapsed 84.4
+E 32.0 observations 1991 elapsed 103.8
+E 45.0 observations 6137 elapsed 131.5
+E 50.0 observations 1089 elapsed 147.7
+E 60.0 observations 728 elapsed 162.3
+   study  k model  n     rmse      mae        r2
+unseen_e  0 local 98 0.171237 0.121270  0.194738
+ matched  0 local 96 0.172991 0.123512  0.191287
+ matched  1 local 96 0.131959 0.089821  0.529430
+ matched  2 local 96 0.113526 0.075642  0.651713
+ matched  3 local 96 0.103032 0.067977  0.713126
+ matched  5 local 96 0.092654 0.059087  0.768009
+unseen_e  0   xgb 98 0.213620 0.156228 -0.253214
+ matched  0   xgb 96 0.215661 0.158323 -0.256868
+ matched  1   xgb 96 0.121946 0.083703  0.598137
+ matched  2   xgb 96 0.110284 0.072217  0.671321
+ matched  3   xgb 96 0.101296 0.065501  0.722713
+ matched  5   xgb 96 0.093347 0.058982  0.764524
+unseen_e  0 equal 98 0.183899 0.129549  0.071245
+ matched  0 equal 96 0.185794 0.131963  0.067160
+ matched  1 equal 96 0.124818 0.083764  0.578980
+ matched  2 equal 96 0.107177 0.070297  0.689578
+ matched  3 equal 96 0.096805 0.062957  0.746758
+ matched  5 equal 96 0.087760 0.055853  0.791868
+unseen_e  0  mean 98 0.221760 0.183903 -0.350544
+ matched  0  mean 96 0.223678 0.185967 -0.352046
+ matched  1  mean 96 0.221379 0.183871 -0.324399
+ matched  2  mean 96 0.219141 0.181816 -0.297756
+ matched  3  mean 96 0.216952 0.179817 -0.271962
+ matched  5  mean 96 0.212755 0.175965 -0.223217
+peak MiB 286

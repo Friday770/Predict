@@ -1,0 +1,170 @@
+pilot_00 base 0.4
+pilot_01 base 0.4
+pilot_02 base 0.4
+pilot_16 base 0.3
+pilot_13 base 0.3
+pilot_18 base 0.3
+pilot_08 base 0.4
+pilot_15 base 0.4
+pilot_06 base 0.4
+pilot_12 base 0.4
+pilot_17 base 0.4
+pilot_14 base 0.4
+pilot_19 base 0.4
+pilot_04 base 0.5
+pilot_07 base 0.5
+pilot_11 base 0.4
+pilot_09 base 0.5
+pilot_03 base 0.5
+pilot_10 base 0.5
+pilot_05 base 0.5
+pilot_20 base 0.3
+pilot_24 base 0.3
+pilot_23 base 0.3
+pilot_21 base 0.3
+pilot_22 base 0.4
+pilot_00 xgb 16.9
+pilot_19 xgb 21.1
+pilot_10 xgb 24.7
+pilot_11 xgb 28.7
+pilot_02 xgb 29.0
+pilot_18 xgb 30.3
+pilot_13 xgb 30.8
+pilot_16 xgb 31.0
+pilot_09 xgb 32.6
+pilot_04 xgb 34.0
+pilot_00 gp 3.5
+pilot_07 xgb 34.1
+pilot_01 gp 3.4
+pilot_02 gp 3.4
+pilot_03 gp 3.5
+pilot_05 gp 3.3
+pilot_04 gp 3.4
+pilot_07 gp 3.2
+pilot_06 gp 3.5
+pilot_08 gp 3.3
+pilot_17 xgb 39.1
+pilot_09 gp 3.3
+pilot_11 gp 3.2
+pilot_10 gp 3.3
+pilot_12 gp 3.3
+pilot_14 xgb 40.7
+pilot_13 gp 3.3
+pilot_05 xgb 41.0
+pilot_14 gp 3.3
+pilot_15 gp 3.4
+pilot_16 gp 3.3
+pilot_00 svr 0.8
+pilot_17 gp 3.2
+pilot_19 gp 3.2
+pilot_18 gp 3.3
+pilot_21 gp 3.3
+pilot_20 gp 3.5
+pilot_01 svr 0.8
+pilot_23 gp 3.3
+pilot_22 gp 3.4
+pilot_03 svr 0.8
+pilot_02 svr 1.1
+pilot_06 svr 0.8
+pilot_04 svr 1.1
+pilot_07 svr 0.7
+pilot_03 xgb 45.2
+pilot_08 svr 0.8
+pilot_05 svr 1.0
+pilot_12 xgb 45.3
+pilot_09 svr 1.1
+pilot_11 svr 0.8
+pilot_10 svr 1.1
+pilot_13 svr 0.8
+pilot_08 xgb 45.9
+pilot_24 gp 3.3
+pilot_17 svr 0.7
+pilot_15 svr 0.8
+pilot_12 svr 1.1
+pilot_18 svr 0.7
+pilot_14 svr 1.1
+pilot_16 svr 1.1
+pilot_20 svr 0.8
+pilot_22 svr 0.8
+pilot_19 svr 1.1
+pilot_24 svr 0.8
+pilot_21 svr 1.0
+pilot_00 knn 0.9
+pilot_01 knn 0.9
+pilot_23 svr 1.1
+pilot_02 knn 0.9
+pilot_04 knn 0.9
+pilot_03 knn 1.0
+pilot_05 knn 0.9
+pilot_06 knn 0.8
+pilot_07 knn 0.9
+pilot_08 knn 0.9
+pilot_09 knn 0.9
+pilot_10 knn 0.9
+pilot_11 knn 0.9
+pilot_12 knn 0.9
+pilot_15 knn 0.8
+pilot_14 knn 0.9
+pilot_13 knn 1.0
+pilot_16 knn 0.9
+pilot_17 knn 0.9
+pilot_18 knn 0.9
+pilot_19 knn 0.9
+pilot_20 knn 0.8
+pilot_21 knn 0.9
+pilot_23 knn 0.8
+pilot_24 knn 0.8
+pilot_22 knn 0.9
+pilot_01 xgb 48.8
+pilot_06 xgb 49.1
+pilot_15 xgb 50.4
+pilot_09 lgb 9.1
+pilot_08 lgb 10.3
+pilot_00 lgb 12.2
+pilot_02 lgb 12.3
+pilot_13 lgb 12.4
+pilot_11 lgb 13.2
+pilot_24 xgb 33.7
+pilot_22 xgb 38.9
+pilot_06 lgb 15.4
+pilot_10 lgb 16.2
+pilot_03 lgb 17.8
+pilot_20 xgb 49.8
+pilot_01 lgb 19.1
+pilot_05 lgb 19.2
+pilot_12 lgb 20.9
+pilot_21 xgb 50.0
+pilot_17 lgb 11.5
+pilot_04 lgb 23.5
+pilot_15 lgb 14.3
+pilot_22 lgb 9.3
+pilot_07 lgb 26.3
+pilot_19 lgb 13.3
+pilot_23 lgb 11.7
+pilot_24 lgb 10.8
+pilot_23 xgb 47.0
+pilot_16 lgb 17.6
+pilot_14 lgb 28.4
+pilot_20 lgb 20.1
+pilot_18 lgb 22.9
+pilot_21 lgb 26.1
+      name     rmse      mae        r2  criterion
+     paper 0.099573 0.062279  0.745420   0.092114
+    E-mean 0.100710 0.066488  0.739569   0.093866
+     knn_8 0.102153 0.066563  0.732055   0.095035
+     knn_1 0.102276 0.066221  0.731407   0.095065
+  CatBoost 0.102403 0.066695  0.730739   0.095262
+        RF 0.103678 0.067467  0.723994   0.096436
+     svr_1 0.108240 0.066156  0.699173   0.099823
+     svr_8 0.108345 0.066640  0.698587   0.100004
+     lgb_8 0.108678 0.067343  0.696733   0.100411
+     lgb_1 0.109780 0.068149  0.690550   0.101454
+ExtraTrees 0.108975 0.072308  0.695070   0.101642
+       XGB 0.109759 0.070505  0.690670   0.101908
+      gp_1 0.110696 0.068631  0.685367   0.102283
+      gp_8 0.111238 0.068379  0.682275   0.102666
+     xgb_1 0.112049 0.069433  0.677627   0.103526
+     xgb_8 0.112447 0.068912  0.675334   0.103740
+  LightGBM 0.111620 0.073811  0.680089   0.104058
+       SVR 0.120693 0.080700  0.625969   0.112694
+      Mean 0.200553 0.162180 -0.032773   0.192879

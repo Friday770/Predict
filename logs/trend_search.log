@@ -1,0 +1,44 @@
+CUDA_VISIBLE_DEVICES 5 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=c3cf8623-2ab1-5d74-e6b8-aa9ffef8a815, pci_bus_id=161, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+train 78 complete 80
+train 79 complete 59
+train 77 complete 5
+train 80 complete 3
+train 76 complete 2
+train 82 complete 1
+train 73 complete 2
+train 88 complete 163
+train 90 complete 2
+train 89 complete 44
+train 91 complete 3
+train 87 complete 2
+train 96 complete 2
+train 97 complete 98
+train 81 complete 1
+train 98 complete 1
+train 65 complete 40
+train 66 complete 20
+     unit  suite        model    n     rmse      mae       r2
+condition repeat     material 1960 0.074250 0.046850 0.848598
+condition repeat        fixed 1960 0.074259 0.046858 0.848559
+condition repeat  ridge_power 1960 0.074734 0.047038 0.846618
+condition repeat          mix 1960 0.076141 0.048035 0.840788
+condition repeat          all 1960 0.076728 0.048204 0.838324
+condition repeat        equal 1960 0.076860 0.047751 0.837767
+condition repeat        local 1960 0.078893 0.047050 0.829071
+condition repeat    regular16 1960 0.078927 0.049442 0.828924
+condition repeat penalty_best 1960 0.079404 0.049730 0.826847
+condition repeat        raw16 1960 0.080392 0.050239 0.822511
+condition repeat         best 1960 0.080968 0.050610 0.819960
+     unit  suite       model    n     rmse      mae       r2
+condition fold10   regular16 1960 0.078626 0.048680 0.830225
+condition fold10 ridge_power 1960 0.074021 0.046294 0.849530
+condition fold10         mix 1960 0.075780 0.047309 0.842295
+condition fold10    material 1960 0.073627 0.046059 0.851128
+condition    loo   regular16   98 0.076792 0.047703 0.838053
+condition    loo ridge_power   98 0.072650 0.045357 0.855051
+condition    loo         mix   98 0.074327 0.046428 0.848285
+condition    loo    material   98 0.072305 0.045164 0.856425
+condition   near   regular16  490 0.078821 0.049730 0.829381
+condition   near ridge_power  490 0.075547 0.048136 0.843262
+condition   near         mix  490 0.076738 0.048748 0.838281
+condition   near    material  490 0.075211 0.048009 0.844652

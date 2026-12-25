@@ -1,0 +1,4 @@
+CUDA_VISIBLE_DEVICES 5 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=c3cf8623-2ab1-5d74-e6b8-aa9ffef8a815, pci_bus_id=161, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+训练折内寻优完成 {'training_groups': 99, 'suite': 'exploratory', 'inner_repeats': 5, 'folds': 5, 'seed': 62911, 'grid_points': 10201, 'penalty': 0.003, 'material': {'rho': np.float64(0.7000000000000001), 'blend': np.float64(0.0)}, 'free_grid': {'rho': np.float64(1.0), 'blend': np.float64(0.0)}}
+已合并 112 条实测、99 个工况。新模型单独保存到 .cache/site-test-zVtMco/site-v2
+本次重训没有独立测试成绩。请用未参与校准的实测工况做后续验证。

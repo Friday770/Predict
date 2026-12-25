@@ -1,0 +1,56 @@
+{
+  "predict": {
+    "archive": "blast-x50-v5-predict.zip",
+    "sha256": "6e983b515bbfe2c9ab14f68d8d8a5a3d9275a7639ed6bd6dc00fb81096b7c68b",
+    "bytes": 667617,
+    "members": 112,
+    "manifest_checked": true,
+    "markdown_links_checked": 4,
+    "model_stages": [
+      "fixed",
+      "full"
+    ],
+    "fixed_csv_byte_identical": true,
+    "prevented_overwrite": true,
+    "batch_selftest": true
+  },
+  "project": {
+    "archive": "blast-x50-v5-project.zip",
+    "sha256": "d5371b07d1b4bc691946d643aadf5b13e9df6915c96044e8ebc4179f93c5878f",
+    "bytes": 121366141,
+    "members": 3436,
+    "manifest_checked": true,
+    "markdown_links_checked": 42,
+    "model_stages": [
+      "fixed",
+      "full"
+    ],
+    "fixed_csv_byte_identical": true,
+    "prevented_overwrite": true,
+    "batch_selftest": true,
+    "legacy_comparison_verified": true,
+    "raw_equal": true,
+    "rebuilt_score_tables_identical": [
+      "point_metrics.csv",
+      "interval_metrics.csv",
+      "point_parameters.csv",
+      "interval_parameters.csv",
+      "observations.csv",
+      "conditions.csv",
+      "historical_match.csv"
+    ],
+    "deep_verification": {
+      "optimizer": "POA-diverse",
+      "point_searches": 202,
+      "point_configs": 48480,
+      "tpe_searches": 404,
+      "tpe_configs": 12928,
+      "point_max_refit_error": 0.0,
+      "quantile_max_refit_error": 0.0,
+      "diverse_steps": 35645
+    },
+    "workbook_sheets": 19,
+    "manuscript_tables": 5,
+    "pdf_pages": 2
+  }
+}

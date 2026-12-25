@@ -1,0 +1,10 @@
+GPU avg utilization [ 0.   0.   0.   0.   0.  75.8  0.   0. ] | minimum free MiB [20180. 13118. 31602. 12134. 10284. 10328. 31602. 28070.] | selected 2
+resampled fixed 99.56
+resampled cv3 100.83
+scope  target  unit  clusters  draws method control metric     delta      p025    median      p975  better
+fixed typical e_gpa         8  50000  batch     poa   rmse -0.008172 -0.013106 -0.008178 -0.003564 1.00000
+fixed typical e_gpa         8  50000  batch   mixed   rmse -0.000285 -0.006308 -0.000201  0.005105 0.52356
+fixed typical e_gpa         8  50000  batch      v2   rmse -0.001329 -0.007221 -0.001147  0.003809 0.63920
+  cv3 typical e_gpa         9  50000  batch     poa   rmse -0.007985 -0.014166 -0.007860 -0.002890 1.00000
+  cv3 typical e_gpa         9  50000  batch   mixed   rmse -0.009273 -0.015905 -0.009218 -0.003506 1.00000
+  cv3 typical e_gpa         9  50000  batch      v2   rmse -0.003464 -0.008034 -0.003405  0.000396 0.93654

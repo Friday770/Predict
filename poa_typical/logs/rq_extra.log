@@ -1,0 +1,60 @@
+jobs 60 workers 20
+1 / 60 cv_00_0 mixed 25.2 0.015319 elapsed 25.3
+2 / 60 cv_00_1 mixed_actual 27.5 0.025782 elapsed 27.6
+3 / 60 cv_00_1 mixed 28.53 0.02042 elapsed 28.6
+4 / 60 cv_00_3 mixed 29.54 0.020267 elapsed 29.7
+5 / 60 cv_00_4 mixed 29.65 0.019033 elapsed 29.8
+6 / 60 cv_00_4 events 34.26 0.024672 elapsed 34.4
+7 / 60 cv_00_2 mixed 36.7 0.020685 elapsed 36.8
+8 / 60 cv_00_1 direct_events 40.53 0.033145 elapsed 40.6
+9 / 60 cv_00_4 direct_events 43.34 0.030592 elapsed 43.5
+10 / 60 cv_00_3 direct_events 43.85 0.028543 elapsed 44.0
+11 / 60 cv_00_0 mixed_actual 44.56 0.020078 elapsed 44.7
+12 / 60 cv_00_1 events 44.83 0.026584 elapsed 44.9
+13 / 60 cv_00_0 direct_events 47.91 0.027316 elapsed 48.0
+14 / 60 cv_00_0 events 48.11 0.021137 elapsed 48.2
+15 / 60 cv_00_2 direct_events 48.75 0.033009 elapsed 48.9
+16 / 60 cv_00_2 events 50.63 0.026269 elapsed 50.7
+17 / 60 cv_00_3 events 51.09 0.025194 elapsed 51.2
+18 / 60 cv_00_2 mixed_actual 51.68 0.026198 elapsed 51.8
+19 / 60 cv_00_4 mixed_actual 51.82 0.024413 elapsed 51.9
+20 / 60 cv_01_0 events 29.55 0.023316 elapsed 54.9
+21 / 60 cv_01_0 mixed 29.47 0.019608 elapsed 58.1
+22 / 60 cv_00_3 mixed_actual 66.42 0.024288 elapsed 66.5
+23 / 60 cv_01_0 direct_events 43.3 0.028304 elapsed 70.9
+24 / 60 cv_01_2 mixed 30.28 0.018163 elapsed 75.0
+ERROR ('cv_01_1', 'direct_events', False)
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/interval.py", line 169, in job
+    rows=tune(blocks,kind)
+         ^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/interval.py", line 110, in tune
+    raise RuntimeError('Excessive repeated TPE proposals')
+RuntimeError: Excessive repeated TPE proposals
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/interval.py", line 212, in <module>
+    if __name__=='__main__':
+        ^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/interval.py", line 209, in main
+    jobs=[(j,k,opt.redo) for s in opt.suites for j,_,_ in parts(s) for k in opt.kinds]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/Friday/Predict/poa_typical/point.py", line 103, in run
+    print(count,'/',len(jobs),*f.result(),'elapsed',round(monotonic()-start,1),flush=True)
+                               ^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/data2/student/zhachentao2024/.conda/envs/friday/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+RuntimeError: Excessive repeated TPE proposals

@@ -1,0 +1,41 @@
+25 / 445 elapsed 2.3
+50 / 445 elapsed 3.5
+75 / 445 elapsed 4.6
+100 / 445 elapsed 5.6
+125 / 445 elapsed 6.8
+150 / 445 elapsed 7.9
+175 / 445 elapsed 9.0
+200 / 445 elapsed 10.1
+225 / 445 elapsed 11.3
+250 / 445 elapsed 12.4
+275 / 445 elapsed 13.5
+300 / 445 elapsed 14.6
+325 / 445 elapsed 15.7
+350 / 445 elapsed 16.7
+375 / 445 elapsed 17.7
+400 / 445 elapsed 18.7
+425 / 445 elapsed 19.8
+observed
+train_version    model     rmse      mae       r2
+     observed material 0.074259 0.046858 0.848559
+       median material 0.074270 0.046892 0.848515
+       winsor material 0.074622 0.047161 0.847075
+     residual material 0.075326 0.047161 0.844175
+bounded
+train_version    model     rmse      mae       r2
+       winsor  partial 0.059432 0.037661 0.894409
+     observed  partial 0.059652 0.037789 0.893628
+       median  partial 0.059674 0.037819 0.893549
+       winsor material 0.060142 0.039020 0.891870
+graph3
+train_version   model     rmse      mae       r2
+       winsor partial 0.056599 0.036703 0.902066
+     observed partial 0.056966 0.036842 0.900790
+       median partial 0.056988 0.036872 0.900714
+     residual partial 0.057654 0.037101 0.898379
+graph9
+train_version   model     rmse      mae       r2
+       winsor partial 0.054024 0.035299 0.908694
+     residual partial 0.054844 0.035836 0.905903
+     observed partial 0.054953 0.035965 0.905529
+       median partial 0.054975 0.035990 0.905451

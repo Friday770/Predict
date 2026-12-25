@@ -1,0 +1,26 @@
+   model  batch  repeats  iterations  median_ms   p90_ms  median_us_per_row
+   local      1        9         100     0.0940   0.0952            94.0014
+   local     98        9          10     3.7782   3.7962            38.5533
+     xgb      1        9         100     0.0919   0.1044            91.9012
+     xgb     98        9          10     0.2644   0.2732             2.6981
+    grid      1        9         100     0.0941   0.0996            94.1035
+    grid     98        9          10     0.3434   0.3592             3.5046
+   equal      1        9         100     0.2151   0.2192           215.0569
+   equal     98        9          10     0.6479   0.6574             6.6107
+ stacked      1        9         100     0.2999   0.3013           299.8745
+ stacked     98        9          10     9.1044   9.1415            92.9024
+monotone      1        9          10     1.9614   2.0831          1961.3755
+monotone     98        9           1   129.3392 165.2492          1319.7882
+   model feature  grid_points  curves  reversals_gt_5mm  max_reverse_m
+   local      pf           65      98                37       0.330206
+     xgb      pf           65      98                 0       0.000000
+    grid      pf           65      98                 0       0.000000
+   equal      pf           65      98                25       0.124456
+ stacked      pf           65      98                30       0.158677
+monotone      pf           65      98                 0       0.000000
+   local     x_b           65      98                72       0.268043
+     xgb     x_b           65      98                 0       0.000000
+    grid     x_b           65      98                 0       0.000000
+   equal     x_b           65      98                71       0.133748
+ stacked     x_b           65      98                71       0.161294
+monotone     x_b           65      98                 0       0.000000

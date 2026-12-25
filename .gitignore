@@ -1,0 +1,25 @@
+.venv/
+.cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.tmp
+*.part.npy
+*.tmp.npz
+*.tmp.xlsx
+*.tmp.gz
+results/paper_grid/cache/
+results/exploratory/cache/
+results/exploratory/calibration/cache/
+*.zip
+!deliverables/blast-x50*.zip
+!comparison_v4/X50对比实验成果.zip
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

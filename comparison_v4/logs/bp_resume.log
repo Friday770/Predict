@@ -1,0 +1,38 @@
+{'torch': '2.11.0+cu128', 'visible': '7', 'device': 'cuda', 'name': 'NVIDIA GeForce RTX 5090', 'start': 1798116568.5581803, 'space': {'width': [4, 8, 12, 16, 24, 32], 'step_size': [0.002, 0.005, 0.01, 0.02, 0.04], 'l2': [0.0, 0.0003, 0.001, 0.01, 0.03], 'epochs': [40, 80, 160, 320]}, 'warm': array([[0, 3, 0, 1],
+       [1, 2, 2, 2],
+       [2, 4, 3, 0],
+       [3, 2, 3, 2],
+       [4, 1, 1, 3],
+       [5, 0, 4, 3]]), 'seed': 9941}
+GPU/CPU replay difference; rerunning on CPU fresh_15_0 1.0950148190969067e-07
+fresh_15_0 {'width': 8, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.077836 CPU max delta 0.0 elapsed 65.85
+fresh_15_1 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.096221 CPU max delta 3.0568125808372315e-09 elapsed 1.02
+fresh_15_2 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.081073 CPU max delta 1.1252110354575962e-13 elapsed 1.11
+fresh_15_3 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.088051 CPU max delta 1.7968959653558159e-13 elapsed 1.17
+fresh_15_4 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.081051 CPU max delta 4.440892098500626e-16 elapsed 1.26
+fresh_16_0 {'width': 8, 'step_size': 0.02, 'l2': 0.0003, 'epochs': 160} inner 0.095119 CPU max delta 2.4300006451483114e-13 elapsed 1.11
+fresh_16_1 {'width': 32, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.082418 CPU max delta 8.764280967632487e-11 elapsed 0.87
+fresh_16_2 {'width': 24, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.076751 CPU max delta 2.7748026099061462e-11 elapsed 0.87
+fresh_16_3 {'width': 16, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.080675 CPU max delta 9.336348361088653e-11 elapsed 0.94
+fresh_16_4 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.08946 CPU max delta 3.3306690738754696e-16 elapsed 0.93
+fresh_17_0 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.083195 CPU max delta 4.2046144343999003e-11 elapsed 1.02
+fresh_17_1 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.086941 CPU max delta 1.6683210368739765e-11 elapsed 0.91
+fresh_17_2 {'width': 12, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.090605 CPU max delta 2.7755575615628914e-16 elapsed 1.05
+fresh_17_3 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.075689 CPU max delta 3.3306690738754696e-16 elapsed 0.97
+fresh_17_4 {'width': 8, 'step_size': 0.02, 'l2': 0.001, 'epochs': 160} inner 0.08204 CPU max delta 2.220446049250313e-16 elapsed 0.87
+fresh_18_0 {'width': 8, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.080722 CPU max delta 2.0768461950204653e-10 elapsed 0.84
+fresh_18_1 {'width': 24, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.08729 CPU max delta 2.7755575615628914e-16 elapsed 0.95
+fresh_18_2 {'width': 8, 'step_size': 0.02, 'l2': 0.001, 'epochs': 160} inner 0.08135 CPU max delta 6.772360450213455e-15 elapsed 0.76
+fresh_18_3 {'width': 12, 'step_size': 0.04, 'l2': 0.001, 'epochs': 320} inner 0.071192 CPU max delta 4.2161815705377137e-10 elapsed 0.87
+fresh_18_4 {'width': 16, 'step_size': 0.005, 'l2': 0.001, 'epochs': 320} inner 0.095696 CPU max delta 2.7755575615628914e-16 elapsed 1.02
+fresh_19_0 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.08849 CPU max delta 3.885780586188048e-16 elapsed 0.93
+fresh_19_1 {'width': 16, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.090861 CPU max delta 3.3306690738754696e-16 elapsed 0.99
+fresh_19_2 {'width': 16, 'step_size': 0.04, 'l2': 0.01, 'epochs': 320} inner 0.088229 CPU max delta 4.163336342344337e-16 elapsed 0.83
+fresh_19_3 {'width': 8, 'step_size': 0.02, 'l2': 0.0003, 'epochs': 320} inner 0.088268 CPU max delta 3.1363800445660672e-15 elapsed 0.98
+fresh_19_4 {'width': 16, 'step_size': 0.02, 'l2': 0.01, 'epochs': 320} inner 0.073787 CPU max delta 3.3306690738754696e-16 elapsed 0.89
+{'torch': '2.11.0+cu128', 'visible': '7', 'device': 'cuda', 'name': 'NVIDIA GeForce RTX 5090', 'start': 1798116568.5581803, 'space': {'width': [4, 8, 12, 16, 24, 32], 'step_size': [0.002, 0.005, 0.01, 0.02, 0.04], 'l2': [0.0, 0.0003, 0.001, 0.01, 0.03], 'epochs': [40, 80, 160, 320]}, 'warm': array([[0, 3, 0, 1],
+       [1, 2, 2, 2],
+       [2, 4, 3, 0],
+       [3, 2, 3, 2],
+       [4, 1, 1, 3],
+       [5, 0, 4, 3]]), 'seed': 9941, 'end': 1798116659.4025133, 'peak_mib': 219.84912109375}

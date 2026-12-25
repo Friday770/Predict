@@ -1,0 +1,64 @@
+Avg util [81.8 77.4  0.   0.   0.  93.8 73.2  0. ] | min free MiB [28670. 16218. 32106. 12134. 10284.  9826. 23918. 32106.] | selected GPU 2
+CUDA_VISIBLE_DEVICES 2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=e411a564-4f57-eb4b-dc89-a34d8c615667, pci_bus_id=65, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+pilot_00 pso sec 0.62 MiB 162
+pilot_01 pso sec 0.12 MiB 162
+pilot_02 pso sec 0.13 MiB 162
+pilot_03 pso sec 0.13 MiB 165
+pilot_04 pso sec 0.12 MiB 165
+pilot_05 pso sec 0.12 MiB 165
+pilot_06 pso sec 0.12 MiB 165
+pilot_07 pso sec 0.12 MiB 165
+pilot_08 pso sec 0.13 MiB 165
+pilot_09 pso sec 0.12 MiB 165
+pilot_10 pso sec 0.12 MiB 165
+pilot_11 pso sec 0.12 MiB 165
+pilot_12 pso sec 0.12 MiB 165
+pilot_13 pso sec 0.13 MiB 165
+pilot_14 pso sec 0.12 MiB 165
+pilot_15 pso sec 0.12 MiB 165
+pilot_16 pso sec 0.12 MiB 165
+pilot_17 pso sec 0.12 MiB 165
+pilot_18 pso sec 0.12 MiB 165
+pilot_19 pso sec 0.12 MiB 165
+pilot_20 pso sec 0.12 MiB 165
+pilot_21 pso sec 0.12 MiB 165
+pilot_22 pso sec 0.12 MiB 165
+pilot_23 pso sec 0.12 MiB 165
+pilot_24 pso sec 0.13 MiB 165
+         name     rmse      mae       r2  criterion
+  dist_random 0.101715 0.062697 0.734346   0.093912
+  dist_hybrid 0.102581 0.063169 0.729804   0.094699
+     dist_pso 0.104013 0.063892 0.722209   0.095989
+dist_random_1 0.105846 0.067072 0.712331   0.098091
+dist_hybrid_1 0.109516 0.066162 0.692037   0.100845
+   dist_pso_1 0.111485 0.067653 0.680864   0.102719
+CUDA_VISIBLE_DEVICES 2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=e411a564-4f57-eb4b-dc89-a34d8c615667, pci_bus_id=65, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+pilot_00 net sec 4.26 MiB 599
+pilot_01 net sec 3.58 MiB 599
+pilot_02 net sec 3.62 MiB 599
+pilot_03 net sec 3.42 MiB 599
+pilot_04 net sec 3.8 MiB 599
+pilot_05 net sec 3.41 MiB 599
+pilot_06 net sec 3.19 MiB 599
+pilot_07 net sec 4.13 MiB 599
+pilot_08 net sec 3.71 MiB 599
+pilot_09 net sec 3.75 MiB 599
+pilot_10 net sec 3.32 MiB 599
+pilot_11 net sec 3.51 MiB 599
+pilot_12 net sec 4.1 MiB 599
+pilot_13 net sec 3.23 MiB 599
+pilot_14 net sec 3.56 MiB 599
+pilot_15 net sec 3.69 MiB 599
+pilot_16 net sec 3.47 MiB 599
+pilot_17 net sec 3.17 MiB 599
+pilot_18 net sec 3.8 MiB 599
+pilot_19 net sec 3.47 MiB 599
+pilot_20 net sec 3.81 MiB 599
+pilot_21 net sec 3.93 MiB 599
+pilot_22 net sec 3.19 MiB 599
+pilot_23 net sec 3.52 MiB 599
+pilot_24 net sec 3.33 MiB 599
+ name     rmse      mae       r2  criterion
+net_1 0.099772 0.062221 0.744398   0.092262
+net_6 0.100142 0.062611 0.742498   0.092636
+net_3 0.100663 0.062720 0.739812   0.093075

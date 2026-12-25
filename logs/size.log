@@ -1,0 +1,49 @@
+GPU avg utilization [ 0.  76.8 76.   0.   0.  86.2 76.   0. ] | minimum free MiB [32106. 11724. 24178. 12134. 10284.  9782. 23960. 31602.] | selected 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+Folds 3 repeat 0 elapsed 2.5
+Folds 3 repeat 5 elapsed 7.4
+Folds 3 repeat 10 elapsed 14.6
+Folds 3 repeat 15 elapsed 20.9
+Folds 5 repeat 0 elapsed 27.4
+Folds 5 repeat 5 elapsed 36.7
+Folds 5 repeat 10 elapsed 45.7
+Folds 5 repeat 15 elapsed 55.1
+Folds 10 repeat 0 elapsed 65.6
+Folds 10 repeat 5 elapsed 76.6
+Folds 10 repeat 10 elapsed 86.6
+GPU avg utilization [ 0.  80.8 75.4  0.   0.  86.4 66.6 19.2] | minimum free MiB [32106. 11724. 24178. 12134. 10284.  9782. 23870. 28670.] | selected 3
+CUDA_VISIBLE_DEVICES 3 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=90086198-92c6-d0cb-60ca-2ef728e2e5f1, pci_bus_id=97, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+Folds 3 repeat 0 elapsed 0.0
+Folds 3 repeat 5 elapsed 0.0
+Folds 3 repeat 10 elapsed 0.0
+Folds 3 repeat 15 elapsed 0.0
+Folds 5 repeat 0 elapsed 0.0
+Folds 5 repeat 5 elapsed 0.0
+Folds 5 repeat 10 elapsed 0.0
+Folds 5 repeat 15 elapsed 0.0
+Folds 10 repeat 0 elapsed 0.0
+Folds 10 repeat 5 elapsed 0.0
+Folds 10 repeat 10 elapsed 0.0
+Folds 10 repeat 15 elapsed 8.1
+Folds 98 repeat 0 elapsed 22.3
+     unit  folds  repeats  min_train  max_train               model     rmse      mae       r2
+condition      3       20         65         66               local 0.081455 0.048792 0.817789
+condition      3       20         65         66                 xgb 0.091736 0.057158 0.768891
+condition      3       20         65         66               equal 0.079946 0.049488 0.824477
+condition      3       20         65         66            monotone 0.085065 0.051691 0.801281
+condition      3       20         65         66 weighted_projection 0.085336 0.052096 0.800009
+condition      5       20         78         79               local 0.078893 0.047050 0.829071
+condition      5       20         78         79                 xgb 0.087112 0.054414 0.791602
+condition      5       20         78         79               equal 0.076860 0.047751 0.837767
+condition      5       20         78         79            monotone 0.082486 0.050121 0.813147
+condition      5       20         78         79 weighted_projection 0.082601 0.050604 0.812627
+condition     10       20         88         89               local 0.078911 0.046615 0.828992
+condition     10       20         88         89                 xgb 0.084500 0.052508 0.803908
+condition     10       20         88         89               equal 0.076023 0.046973 0.841281
+condition     10       20         88         89            monotone 0.081454 0.049270 0.817792
+condition     10       20         88         89 weighted_projection 0.081723 0.049921 0.816586
+condition     98        1         97         97               local 0.077379 0.045723 0.835566
+condition     98        1         97         97                 xgb 0.082772 0.050999 0.811850
+condition     98        1         97         97               equal 0.074648 0.045998 0.846969
+condition     98        1         97         97            monotone 0.080635 0.048433 0.821439
+condition     98        1         97         97 weighted_projection 0.080830 0.049118 0.820572

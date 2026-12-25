@@ -1,0 +1,62 @@
+method         batch  caplocal   capmat   capped   eprior     flex  guarded  kriging  kriging_fixed  kriging_half     mild    mixed     mono      poa       v2  wide_batch
+scope role                                                                                                                                                                
+cv3   test   0.90907   0.90919  0.90724  0.84611  0.88257  0.89730  0.89585  0.88853        0.88999       0.90135  0.87816  0.87448  0.87995  0.87962  0.89680     0.89780
+fixed test   0.97261   0.68363  0.91041  0.87426  0.93657  0.96302  0.96840  0.84790        0.83174       0.88276  0.96361  0.97199  0.93100  0.95181  0.96963     0.96438
+      train  0.98967   0.99133  0.98981  0.95318  0.98905  0.99120  0.97619  0.99118        0.99150       0.99073  0.98907  0.98507  0.97697  0.98930  0.99185     0.99035
+full  train  0.98868   0.98826  0.98731  0.97646  0.99111  0.99006  0.97582  0.98589        0.98774       0.98696  0.98487  0.98499  0.97566  0.98436  0.99144     0.98796
+ method            target   N     wis  picp80  mpiw80  picp95  mpiw95
+   mild           typical 294 0.01812 0.81633 0.13729 0.94218 0.22435
+   mild typical_for_event 330 0.02572 0.76667 0.13653 0.87879 0.22388
+   mild             event 330 0.02545 0.84545 0.18263 0.93333 0.32636
+   mono           typical 294 0.01714 0.86735 0.14420 0.95238 0.22565
+   mono typical_for_event 330 0.02433 0.82121 0.14401 0.89394 0.22415
+   mono             event 330 0.02484 0.86970 0.16974 0.92424 0.31416
+   flex           typical 294 0.01617 0.76531 0.11056 0.91837 0.18915
+   flex typical_for_event 330 0.02270 0.70909 0.10949 0.86667 0.18779
+   flex             event 330 0.02209 0.83939 0.17619 0.96061 0.33948
+  batch           typical 294 0.01515 0.86395 0.13025 0.95918 0.20147
+  batch typical_for_event 330 0.02278 0.75152 0.12965 0.89697 0.20023
+  batch             event 330 0.02236 0.86364 0.17302 0.94848 0.30257
+guarded           typical 294 0.01625 0.86054 0.13909 0.94218 0.20990
+guarded typical_for_event 330 0.02497 0.76364 0.13807 0.87879 0.20884
+guarded             event 330 0.02430 0.84242 0.16664 0.92424 0.29978
+ capmat           typical 294 0.01531 0.83333 0.12581 0.92857 0.19418
+ capmat typical_for_event 330 0.02399 0.72424 0.12496 0.86061 0.19264
+ capmat             event 330 0.02280 0.83636 0.17001 0.93333 0.28879
+mild fixed point 0.0 quantile 0.0
+mono fixed point 0.0 quantile 0.0
+flex fixed point 0.0 quantile 0.0
+batch fixed point 3.3306690738754696e-16 quantile 7.771561172376096e-16
+guarded fixed point 2.220446049250313e-16 quantile 5.551115123125783e-16
+capmat fixed point 2.7755575615628914e-16 quantile 5.551115123125783e-16
+mild full point 0.0 quantile 0.0
+mono full point 0.0 quantile 0.0
+flex full point 0.0 quantile 0.0
+batch full point 4.440892098500626e-16 quantile 8.881784197001252e-16
+guarded full point 4.440892098500626e-16 quantile 7.771561172376096e-16
+capmat full point 4.440892098500626e-16 quantile 6.661338147750939e-16
+stage  method field  N  knots  reversed  over_5mm  flat  max_violation_m  median_change_m
+fixed    mild    pf 98    243         0         0    98         0.000000         0.000000
+fixed    mono    pf 98    243         0         0     0         0.000000         0.005800
+fixed    flex    pf 98    243        59        49     0         0.314444         0.046261
+fixed   batch    pf 98    243        57        46     0         0.198255         0.021128
+fixed  capmat    pf 98    243        41        16     0         0.168462         0.019718
+fixed guarded    pf 98    243         0         0     0         0.000000         0.002646
+fixed    mild   x_b 98    251         0         0     0         0.000000         0.067094
+fixed    mono   x_b 98    251         0         0     0         0.000000         0.152294
+fixed    flex   x_b 98    251        93        86     0         0.123088         0.173435
+fixed   batch   x_b 98    251        93        84     0         0.064603         0.090294
+fixed  capmat   x_b 98    251        98        84     0         0.172916         0.078369
+fixed guarded   x_b 98    251         0         0     0         0.000000         0.059845
+ full    mild    pf 98    243         0         0    76         0.000000         0.000000
+ full    mono    pf 98    243         0         0     0         0.000000         0.006192
+ full    flex    pf 98    243        61        54     0         0.269919         0.052729
+ full   batch    pf 98    243        61        46     0         0.121343         0.024165
+ full  capmat    pf 98    243        42        16     0         0.120443         0.019553
+ full guarded    pf 98    243         0         0     0         0.000000         0.002528
+ full    mild   x_b 98    251         0         0     0         0.000000         0.080933
+ full    mono   x_b 98    251         0         0     0         0.000000         0.161053
+ full    flex   x_b 98    251        93        84     0         0.120748         0.175430
+ full   batch   x_b 98    251        93        80     0         0.065579         0.089162
+ full  capmat   x_b 98    251        98        89     0         0.079631         0.074990
+ full guarded   x_b 98    251         0         0     0         0.000000         0.062294

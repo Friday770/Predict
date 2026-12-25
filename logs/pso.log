@@ -1,0 +1,22 @@
+Avg util [76.8 74.   0.   0.   0.  96.2 64.8  0. ] | min free MiB [28670. 16218. 32106. 12134. 10284.  9826. 23918. 32106.] | selected GPU 2
+CUDA_VISIBLE_DEVICES 2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=e411a564-4f57-eb4b-dc89-a34d8c615667, pci_bus_id=65, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+/data2/student/zhachentao2024/Friday/Predict/src/pso.py:49: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  def T(z):return torch.as_tensor(z,device=device,dtype=torch.float32)
+random time 1.3226886573247612 peak MiB 300
+random mean {'rmse': 0.0889541051166243, 'mae': 0.056343582345124994, 'r2': 0.7968222029680619}
+      name      rmse       mae        r2  criterion
+19   572_3  0.088209  0.056213  0.800212   0.081810
+42  871_10  0.088786  0.056931  0.797589   0.082415
+18   572_2  0.088979  0.058208  0.796707   0.082825
+pso time 0.21805059863254428 peak MiB 300
+pso mean {'rmse': 0.08585507909903893, 'mae': 0.05447870328067205, 'r2': 0.8107324142185008}
+      name      rmse       mae        r2  criterion
+18   572_2  0.085834  0.054254  0.810823   0.079518
+44  871_12  0.085872  0.054197  0.810657   0.079537
+33   871_1  0.085836  0.054364  0.810818   0.079541
+hybrid time 0.29050468606874347 peak MiB 300
+hybrid mean {'rmse': 0.08593308667577883, 'mae': 0.054403295229451774, 'r2': 0.8103883224473118}
+      name      rmse       mae        r2  criterion
+30  572_14  0.085826  0.054272  0.810862   0.079515
+37   871_5  0.085793  0.054429  0.811005   0.079520
+8    145_8  0.085833  0.054371  0.810828   0.079541

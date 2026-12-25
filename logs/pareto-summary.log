@@ -1,0 +1,14 @@
+     unit  suite       model    n     rmse      mae       r2
+condition repeat  center_mix 1960 0.076277 0.047922 0.840218
+condition repeat       equal 1960 0.076860 0.047751 0.837767
+condition repeat   sobol_mix 1960 0.077164 0.048775 0.836481
+condition repeat      center 1960 0.078342 0.050370 0.831450
+condition repeat       local 1960 0.078893 0.047050 0.829071
+condition repeat sobol16_mix 1960 0.079363 0.049044 0.827027
+condition repeat       sobol 1960 0.079949 0.051671 0.824463
+condition repeat  pareto_mix 1960 0.080446 0.049637 0.822275
+condition repeat  nsga16_mix 1960 0.081162 0.049975 0.819098
+condition repeat     sobol16 1960 0.084711 0.052143 0.802932
+condition repeat         xgb 1960 0.087112 0.054414 0.791602
+condition repeat      pareto 1960 0.087783 0.053512 0.788377
+condition repeat      nsga16 1960 0.089780 0.054287 0.778641

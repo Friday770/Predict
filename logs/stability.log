@@ -1,0 +1,33 @@
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+Completed 1 elapsed 2.3
+Completed 21 elapsed 3.7
+Completed 41 elapsed 5.2
+Completed 61 elapsed 6.6
+Completed 81 elapsed 8.0
+Completed 101 elapsed 9.7
+   suite  model    n     rmse      mae        r2
+  repeat  local 1960 0.078893 0.047050  0.829071
+  repeat    xgb 1960 0.087112 0.054414  0.791602
+  repeat  equal 1960 0.076860 0.047751  0.837767
+  repeat smooth 1960 0.076860 0.047751  0.837767
+unseen_e  local   98 0.171237 0.121270  0.194738
+unseen_e    xgb   98 0.213620 0.156228 -0.253214
+unseen_e  equal   98 0.183899 0.129549  0.071245
+unseen_e smooth   98 0.184001 0.129665  0.070221
+feature change  model    n   mean_m    p95_m    max_m  over_5cm
+  e_gpa gpa001  local 3920 0.080983 0.260647 0.561015  0.496939
+  e_gpa gpa001    xgb 3920 0.037069 0.347102 0.431830  0.130357
+  e_gpa gpa001  equal 3920 0.069079 0.250726 0.413791  0.398980
+  e_gpa gpa001 smooth 3920 0.000117 0.000771 0.001882  0.000000
+  e_gpa   pct1  local 3920 0.080989 0.260715 0.561084  0.496173
+  e_gpa   pct1    xgb 3920 0.037069 0.347102 0.431830  0.130357
+  e_gpa   pct1  equal 3920 0.069075 0.250365 0.414866  0.399745
+  e_gpa   pct1 smooth 3920 0.013106 0.050567 0.124841  0.051531
+  e_gpa   pct2  local 3920 0.081003 0.260896 0.561161  0.497194
+  e_gpa   pct2    xgb 3920 0.037069 0.347102 0.431830  0.130357
+  e_gpa   pct2  equal 3920 0.069078 0.250814 0.415982  0.400000
+  e_gpa   pct2 smooth 3920 0.035887 0.124750 0.280931  0.261990
+  e_gpa   pct5  local 3920 0.081102 0.260926 0.561392  0.496939
+  e_gpa   pct5    xgb 3920 0.045357 0.347102 0.431830  0.181378
+  e_gpa   pct5  equal 3920 0.071900 0.256379 0.419424  0.399490
+  e_gpa   pct5 smooth 3920 0.074148 0.256960 0.419424  0.399490

@@ -1,0 +1,38 @@
+Avg util [ 0.   0.   0.   0.   0.  93.2 15.6  0. ] | min free MiB [32106. 19652. 32106. 12134. 10284.  9826. 25626. 32106.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+5 time 2.1 s
+10 time 3.7 s
+15 time 5.3 s
+20 time 6.8 s
+25 time 8.4 s
+30 time 10.0 s
+35 time 11.6 s
+40 time 13.1 s
+45 time 14.7 s
+50 time 16.3 s
+55 time 17.8 s
+60 time 19.4 s
+65 time 20.9 s
+70 time 22.5 s
+75 time 24.0 s
+80 time 25.6 s
+85 time 27.2 s
+90 time 28.8 s
+95 time 30.3 s
+100 time 31.9 s
+                         name     rmse      mae       r2  criterion
+   prior_1d_regularized_0.003 0.078857 0.050242 0.840331   0.073134
+   prior_3d_regularized_0.015 0.079051 0.050419 0.839544   0.073324
+                 prior_center 0.079044 0.050448 0.839571   0.073325
+           prior_3d_pso_0.003 0.079649 0.050770 0.837105   0.073873
+        prior_3d_random_0.003 0.079667 0.050783 0.837031   0.073891
+   prior_3d_regularized_0.003 0.079673 0.050776 0.837006   0.073894
+no_prior_3d_regularized_0.015 0.079896 0.052066 0.836094   0.074330
+no_prior_1d_regularized_0.003 0.079922 0.051980 0.835988   0.074333
+              no_prior_center 0.080077 0.052065 0.835349   0.074475
+     no_prior_3d_random_0.003 0.080318 0.052433 0.834357   0.074741
+        no_prior_3d_pso_0.003 0.080323 0.052452 0.834337   0.074749
+no_prior_3d_regularized_0.003 0.080345 0.052458 0.834248   0.074767
+     prior_3d_regularized_0.0 0.080884 0.051145 0.832017   0.074936
+  no_prior_3d_regularized_0.0 0.080977 0.052687 0.831628   0.075319
+rmse_sd [('no_prior_center', np.float64(0.0057)), ('no_prior_3d_regularized_0.003', np.float64(0.0048)), ('no_prior_3d_pso_0.003', np.float64(0.0048)), ('no_prior_3d_random_0.003', np.float64(0.0049)), ('no_prior_3d_regularized_0.015', np.float64(0.0055)), ('no_prior_3d_regularized_0.0', np.float64(0.0041)), ('no_prior_1d_regularized_0.003', np.float64(0.0057)), ('prior_center', np.float64(0.0061)), ('prior_3d_regularized_0.003', np.float64(0.0055)), ('prior_3d_pso_0.003', np.float64(0.0056)), ('prior_3d_random_0.003', np.float64(0.0056)), ('prior_3d_regularized_0.015', np.float64(0.006)), ('prior_3d_regularized_0.0', np.float64(0.0048)), ('prior_1d_regularized_0.003', np.float64(0.0061))]

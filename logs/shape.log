@@ -1,0 +1,17 @@
+Avg util [ 0.  0.  0.  0.  0. 93. 32.  0.] | min free MiB [32106. 19652. 32106. 12134. 10284.  9828. 25626. 32106.] | selected GPU 0
+CUDA_VISIBLE_DEVICES 0 _CudaDeviceProperties(name='NVIDIA GeForce RTX 5090', major=12, minor=0, total_memory=32120MB, multi_processor_count=170, uuid=1fe8fa5c-af2b-2329-298b-729d49c7ad24, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=96MB)
+0 0.5
+20 1.4
+40 2.8
+60 4.4
+80 5.8
+100 7.0
+120 7.7
+ suite          model     rmse      mae       r2
+  near monotone_local 0.086070 0.052409 0.796555
+  near   monotone_mix 0.082488 0.051039 0.813136
+prefix monotone_local 0.129728 0.098349 0.537825
+prefix   monotone_mix 0.125252 0.093657 0.569166
+repeat monotone_local 0.084820 0.050611 0.802420
+repeat   monotone_mix 0.082486 0.050121 0.813147
+max CUDA vs CPU 1.2358649361665641e-06

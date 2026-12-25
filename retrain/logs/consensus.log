@@ -1,0 +1,22 @@
+        version  modified  within_e_sd_m  mean_adjust_m  max_adjust_m  over_10cm
+      consensus        98        0.02996        0.03322       0.31354          4
+consensus_plain        98        0.03771        0.03192       0.20990          4
+  consensus_cap        98        0.05046        0.02806       0.10000          0
+ suite reference             model    n    rmse     mae      r2   bias_m  within_5cm
+random   robust9    consensus_pure 1960 0.04765 0.03339 0.92002 -0.00188     0.76531
+random   robust9     consensus_mix 1960 0.04728 0.03300 0.92123 -0.00043     0.77194
+random   robust9 consensus_cap_mix 1960 0.04970 0.03415 0.91299  0.00325     0.76327
+random   robust9           typical 1960 0.04821 0.03378 0.91811 -0.00052     0.75867
+ range   robust9    consensus_pure 1960 0.05704 0.03682 0.88730 -0.00500     0.80765
+ range   robust9     consensus_mix 1960 0.05257 0.03552 0.90426 -0.00232     0.78776
+ range   robust9 consensus_cap_mix 1960 0.05415 0.03664 0.89841  0.00052     0.76735
+ range   robust9           typical 1960 0.04904 0.03267 0.91668 -0.00377     0.79541
+spread   robust9    consensus_pure 1960 0.04473 0.03129 0.92788 -0.00007     0.77551
+spread   robust9     consensus_mix 1960 0.04585 0.03190 0.92420  0.00106     0.76633
+spread   robust9 consensus_cap_mix 1960 0.05003 0.03423 0.90976  0.00456     0.75561
+spread   robust9           typical 1960 0.04611 0.03246 0.92336  0.00068     0.76224
+ group members  e_gpa    y  n_combinations  consensus_m  all_mean_m  all_std_m  all_min_m  all_max_m
+    91    Db10   9.57 0.35              36       0.3677      0.4106     0.0784     0.3061     0.5330
+    42     Db2   9.57 0.76              36       0.4465      0.4709     0.0694     0.3445     0.5652
+    44     Db4   9.57 0.55              36       0.4431      0.4662     0.0650     0.3438     0.5518
+    46     Db6   9.57 0.23              36       0.3281      0.3274     0.0543     0.2756     0.4760

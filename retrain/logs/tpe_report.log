@@ -1,0 +1,32 @@
+ suite    model reference   target    n  repeats    rmse     mae      r2   bias_m  within_5cm
+  five     base    target observed 1960       20 0.07396 0.04652 0.84978 -0.00375     0.72755
+  five     best    target observed 1960       20 0.08158 0.04990 0.81722 -0.00500     0.69541
+  five     top8    target observed 1960       20 0.08147 0.04970 0.81771 -0.00513     0.69898
+  five    start    target observed 1960       20 0.08174 0.05024 0.81651 -0.00030     0.70663
+  five balanced    target observed 1960       20 0.07645 0.04709 0.83950 -0.00444     0.72194
+  five interior    target observed 1960       20 0.07559 0.04689 0.84310 -0.00400     0.72908
+random     base    target  robust9 1960       20 0.04821 0.03378 0.91811 -0.00052     0.75867
+random     best    target  robust9 1960       20 0.05257 0.03643 0.90262 -0.00220     0.73724
+random     top8    target  robust9 1960       20 0.05209 0.03602 0.90439 -0.00216     0.73827
+random    start    target  robust9 1960       20 0.05294 0.03658 0.90126 -0.00215     0.73776
+random balanced    target  robust9 1960       20 0.04911 0.03413 0.91502 -0.00134     0.75051
+random interior    target  robust9 1960       20 0.04841 0.03379 0.91744 -0.00070     0.75459
+replay     base    target observed   20        1 0.05493 0.03486 0.88570  0.01573     0.80000
+replay     best    target observed   20        1 0.04609 0.03117 0.91953  0.00144     0.80000
+replay     top8    target observed   20        1 0.04672 0.03226 0.91733  0.00024     0.80000
+replay    start    target observed   20        1 0.03951 0.02926 0.94088  0.01140     0.80000
+replay balanced    target observed   20        1 0.04639 0.03134 0.91850  0.00798     0.85000
+replay interior    target observed   20        1 0.05045 0.03202 0.90362  0.01247     0.85000
+spread     base    target  robust9 1960       20 0.04611 0.03246 0.92336  0.00068     0.76224
+spread     best    target  robust9 1960       20 0.04848 0.03427 0.91526 -0.00164     0.74439
+spread     top8    target  robust9 1960       20 0.04803 0.03393 0.91683 -0.00165     0.74235
+spread    start    target  robust9 1960       20 0.04897 0.03440 0.91356 -0.00140     0.74949
+spread balanced    target  robust9 1960       20 0.04626 0.03272 0.92284 -0.00048     0.75204
+spread interior    target  robust9 1960       20 0.04616 0.03264 0.92319  0.00001     0.75765
+   ten     base    target observed 1960       20 0.07298 0.04567 0.85372 -0.00362     0.72959
+   ten     best    target observed 1960       20 0.08049 0.04948 0.82209 -0.00484     0.68112
+   ten     top8    target observed 1960       20 0.07985 0.04909 0.82489 -0.00501     0.68316
+   ten    start    target observed 1960       20 0.08076 0.04927 0.82089 -0.00046     0.71633
+   ten balanced    target observed 1960       20 0.07525 0.04656 0.84451 -0.00431     0.72704
+   ten interior    target observed 1960       20 0.07439 0.04615 0.84803 -0.00371     0.73112
+fits 516975 trials 50160

@@ -1,0 +1,29 @@
+  scope  cohort  target method  focal  cases    rmse     mae      r2
+   cv20       0 typical  batch   1305   1305 0.04106 0.02867 0.94735
+   cv20       0       y  batch   1305   1305 0.08127 0.05370 0.83584
+   cv20       1 typical  batch   1305   1305 0.07560 0.04943 0.85795
+   cv20       1       y  batch   1305   1305 0.07560 0.04943 0.85795
+   cv20       2 typical  batch   1305   4490 0.05556 0.03716 0.91554
+   cv20       2       y  batch   1305   4490 0.08000 0.05302 0.84096
+   cv20       3 typical  batch   1305   6798 0.04518 0.03139 0.93709
+   cv20       3       y  batch   1305   6798 0.08161 0.05388 0.83447
+fresh20       0 typical  batch   1290   1290 0.04515 0.03142 0.93738
+fresh20       0       y  batch   1290   1290 0.07951 0.05257 0.84012
+fresh20       1 typical  batch   1290   1290 0.07464 0.04890 0.85912
+fresh20       1       y  batch   1290   1290 0.07464 0.04890 0.85912
+fresh20       2 typical  batch   1290   4562 0.05618 0.03759 0.91289
+fresh20       2       y  batch   1290   4562 0.07835 0.05178 0.84475
+fresh20       3 typical  batch   1290   7383 0.04832 0.03361 0.92909
+fresh20       3       y  batch   1290   7383 0.07980 0.05267 0.83895
+scope  target                method    N      r2  between_e_fraction  within_e_centered_r2  skill_vs_training_e_mean    rmse  between_e_error_mse  within_e_error_mse
+ cv20 typical             typical_e 1960 0.87905             0.92013              -0.50226                   0.00000 0.06023              0.00003             0.00360
+ cv20 typical                   poa 1960 0.88824             0.92013              -0.36662                   0.07593 0.05790              0.00008             0.00327
+ cv20 typical                 mixed 1960 0.88249             0.92013              -0.43180                   0.02840 0.05937              0.00009             0.00343
+ cv20 typical                    v2 1960 0.90703             0.92013              -0.15584                   0.23134 0.05281              0.00002             0.00277
+ cv20 typical                 batch 1960 0.91440             0.92013              -0.06188                   0.29223 0.05067              0.00002             0.00254
+ cv20 typical               guarded 1960 0.90335             0.92013              -0.19477                   0.20092 0.05384              0.00004             0.00286
+ cv20 typical                  flex 1960 0.90188             0.92013              -0.21124                   0.18874 0.05425              0.00004             0.00290
+ cv20 typical                capmat 1960 0.91411             0.92013              -0.06316                   0.28981 0.05076              0.00003             0.00255
+ cv20 typical             pre_batch 1960 0.89799             0.92013              -0.26836                   0.15661 0.05532              0.00002             0.00304
+ cv20 typical joint_v2_material_raw 1960 0.91735             0.92013              -0.01904                   0.31660 0.04979              0.00004             0.00244
+ cv20 typical                 equal 1960 0.91657             0.92013              -0.03348                   0.31015 0.05003              0.00003             0.00248
